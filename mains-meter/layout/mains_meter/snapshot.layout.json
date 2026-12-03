@@ -1,0 +1,6382 @@
+{
+  "footprints": [
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 152500000,
+            "y": 97480000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 152607836,
+            "y": 97120000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 152392164,
+            "y": 97120000
+          },
+          "shape": 0,
+          "start": {
+            "x": 152392164,
+            "y": 97120000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 152607836,
+            "y": 97840000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 152392164,
+            "y": 97840000
+          },
+          "shape": 0,
+          "start": {
+            "x": 152392164,
+            "y": 97840000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153000000,
+            "y": 97730000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 152000000,
+            "y": 97230000
+          },
+          "shape": 1,
+          "start": {
+            "x": 152000000,
+            "y": 97230000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153410000,
+            "y": 97940000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 151590000,
+            "y": 97020000
+          },
+          "shape": 1,
+          "start": {
+            "x": 151590000,
+            "y": 97020000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 152020000,
+            "y": 97480000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 152980000,
+            "y": 97480000
+          }
+        }
+      ],
+      "position": {
+        "x": 152500000,
+        "y": 97480000
+      },
+      "reference": "C16",
+      "uuid": "c6dc85e5-4189-5535-a30a-af8e974f1da8",
+      "value": "100nF"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 155510000,
+            "y": 98990000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 155617836,
+            "y": 98630000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 155402164,
+            "y": 98630000
+          },
+          "shape": 0,
+          "start": {
+            "x": 155402164,
+            "y": 98630000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 155617836,
+            "y": 99350000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 155402164,
+            "y": 99350000
+          },
+          "shape": 0,
+          "start": {
+            "x": 155402164,
+            "y": 99350000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 156010000,
+            "y": 99240000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 155010000,
+            "y": 98740000
+          },
+          "shape": 1,
+          "start": {
+            "x": 155010000,
+            "y": 98740000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 156420000,
+            "y": 99450000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 154600000,
+            "y": 98530000
+          },
+          "shape": 1,
+          "start": {
+            "x": 154600000,
+            "y": 98530000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 155030000,
+            "y": 98990000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 155990000,
+            "y": 98990000
+          }
+        }
+      ],
+      "position": {
+        "x": 155510000,
+        "y": 98990000
+      },
+      "reference": "C17",
+      "uuid": "aa49d85a-47f3-5a32-8ede-b892cb11bb43",
+      "value": "100nF"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 160120000,
+            "y": 101300000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 160227836,
+            "y": 100940000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 160012164,
+            "y": 100940000
+          },
+          "shape": 0,
+          "start": {
+            "x": 160012164,
+            "y": 100940000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 160227836,
+            "y": 101660000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 160012164,
+            "y": 101660000
+          },
+          "shape": 0,
+          "start": {
+            "x": 160012164,
+            "y": 101660000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 160620000,
+            "y": 101550000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 159620000,
+            "y": 101050000
+          },
+          "shape": 1,
+          "start": {
+            "x": 159620000,
+            "y": 101050000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 161030000,
+            "y": 101760000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 159210000,
+            "y": 100840000
+          },
+          "shape": 1,
+          "start": {
+            "x": 159210000,
+            "y": 100840000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 159640000,
+            "y": 101300000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 160600000,
+            "y": 101300000
+          }
+        }
+      ],
+      "position": {
+        "x": 160120000,
+        "y": 101300000
+      },
+      "reference": "C3",
+      "uuid": "6ac41ffe-11dd-52b6-8fa0-01f427c907f3",
+      "value": "1nF"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 160625000,
+            "y": 104530000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 160732836,
+            "y": 104170000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 160517164,
+            "y": 104170000
+          },
+          "shape": 0,
+          "start": {
+            "x": 160517164,
+            "y": 104170000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 160732836,
+            "y": 104890000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 160517164,
+            "y": 104890000
+          },
+          "shape": 0,
+          "start": {
+            "x": 160517164,
+            "y": 104890000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 161125000,
+            "y": 104780000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 160125000,
+            "y": 104280000
+          },
+          "shape": 1,
+          "start": {
+            "x": 160125000,
+            "y": 104280000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 161535000,
+            "y": 104990000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 159715000,
+            "y": 104070000
+          },
+          "shape": 1,
+          "start": {
+            "x": 159715000,
+            "y": 104070000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 160145000,
+            "y": 104530000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 161105000,
+            "y": 104530000
+          }
+        }
+      ],
+      "position": {
+        "x": 160625000,
+        "y": 104530000
+      },
+      "reference": "C4",
+      "uuid": "3c49da33-4db1-5e4a-9b0b-f3adc7374540",
+      "value": "100nF"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 163635000,
+            "y": 106040000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 163742836,
+            "y": 105680000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 163527164,
+            "y": 105680000
+          },
+          "shape": 0,
+          "start": {
+            "x": 163527164,
+            "y": 105680000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 163742836,
+            "y": 106400000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 163527164,
+            "y": 106400000
+          },
+          "shape": 0,
+          "start": {
+            "x": 163527164,
+            "y": 106400000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 164135000,
+            "y": 106290000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 163135000,
+            "y": 105790000
+          },
+          "shape": 1,
+          "start": {
+            "x": 163135000,
+            "y": 105790000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 164545000,
+            "y": 106500000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 162725000,
+            "y": 105580000
+          },
+          "shape": 1,
+          "start": {
+            "x": 162725000,
+            "y": 105580000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 163155000,
+            "y": 106040000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 164115000,
+            "y": 106040000
+          }
+        }
+      ],
+      "position": {
+        "x": 163635000,
+        "y": 106040000
+      },
+      "reference": "C5",
+      "uuid": "238b2519-d4c4-5c22-982d-a056b4439e10",
+      "value": "100nF"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 163720000,
+            "y": 112225000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 163827836,
+            "y": 111865000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 163612164,
+            "y": 111865000
+          },
+          "shape": 0,
+          "start": {
+            "x": 163612164,
+            "y": 111865000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 163827836,
+            "y": 112585000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 163612164,
+            "y": 112585000
+          },
+          "shape": 0,
+          "start": {
+            "x": 163612164,
+            "y": 112585000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 164220000,
+            "y": 112475000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 163220000,
+            "y": 111975000
+          },
+          "shape": 1,
+          "start": {
+            "x": 163220000,
+            "y": 111975000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 164630000,
+            "y": 112685000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 162810000,
+            "y": 111765000
+          },
+          "shape": 1,
+          "start": {
+            "x": 162810000,
+            "y": 111765000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 163240000,
+            "y": 112225000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 164200000,
+            "y": 112225000
+          }
+        }
+      ],
+      "position": {
+        "x": 163720000,
+        "y": 112225000
+      },
+      "reference": "C8",
+      "uuid": "5e2e0fc5-6771-5b9c-9bb8-a33ed025ff1b",
+      "value": "1nF"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 165235000,
+            "y": 107360000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 165342836,
+            "y": 107000000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 165127164,
+            "y": 107000000
+          },
+          "shape": 0,
+          "start": {
+            "x": 165127164,
+            "y": 107000000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 165342836,
+            "y": 107720000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 165127164,
+            "y": 107720000
+          },
+          "shape": 0,
+          "start": {
+            "x": 165127164,
+            "y": 107720000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 165735000,
+            "y": 107610000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 164735000,
+            "y": 107110000
+          },
+          "shape": 1,
+          "start": {
+            "x": 164735000,
+            "y": 107110000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 166145000,
+            "y": 107820000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 164325000,
+            "y": 106900000
+          },
+          "shape": 1,
+          "start": {
+            "x": 164325000,
+            "y": 106900000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 164755000,
+            "y": 107360000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 165715000,
+            "y": 107360000
+          }
+        }
+      ],
+      "position": {
+        "x": 165235000,
+        "y": 107360000
+      },
+      "reference": "C6",
+      "uuid": "6519afad-d55c-5995-9a1e-59098dadd86b",
+      "value": "1nF"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 167145000,
+            "y": 108350000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 167252836,
+            "y": 107990000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 167037164,
+            "y": 107990000
+          },
+          "shape": 0,
+          "start": {
+            "x": 167037164,
+            "y": 107990000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 167252836,
+            "y": 108710000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 167037164,
+            "y": 108710000
+          },
+          "shape": 0,
+          "start": {
+            "x": 167037164,
+            "y": 108710000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 167645000,
+            "y": 108600000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 166645000,
+            "y": 108100000
+          },
+          "shape": 1,
+          "start": {
+            "x": 166645000,
+            "y": 108100000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 168055000,
+            "y": 108810000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 166235000,
+            "y": 107890000
+          },
+          "shape": 1,
+          "start": {
+            "x": 166235000,
+            "y": 107890000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 166665000,
+            "y": 108350000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 167625000,
+            "y": 108350000
+          }
+        }
+      ],
+      "position": {
+        "x": 167145000,
+        "y": 108350000
+      },
+      "reference": "C7",
+      "uuid": "67eeb29c-2127-56b7-ae7b-8778fe46fdb5",
+      "value": "100nF"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 167420000,
+            "y": 121390000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 167527836,
+            "y": 121030000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 167312164,
+            "y": 121030000
+          },
+          "shape": 0,
+          "start": {
+            "x": 167312164,
+            "y": 121030000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 167527836,
+            "y": 121750000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 167312164,
+            "y": 121750000
+          },
+          "shape": 0,
+          "start": {
+            "x": 167312164,
+            "y": 121750000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 167920000,
+            "y": 121640000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 166920000,
+            "y": 121140000
+          },
+          "shape": 1,
+          "start": {
+            "x": 166920000,
+            "y": 121140000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 168330000,
+            "y": 121850000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 166510000,
+            "y": 120930000
+          },
+          "shape": 1,
+          "start": {
+            "x": 166510000,
+            "y": 120930000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 166940000,
+            "y": 121390000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 167900000,
+            "y": 121390000
+          }
+        }
+      ],
+      "position": {
+        "x": 167420000,
+        "y": 121390000
+      },
+      "reference": "C12",
+      "uuid": "e7d43d0f-ba49-5095-9b72-620d2ce9df90",
+      "value": "100pF C0G"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 173460000,
+            "y": 126120000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 173567836,
+            "y": 125760000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 173352164,
+            "y": 125760000
+          },
+          "shape": 0,
+          "start": {
+            "x": 173352164,
+            "y": 125760000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 173567836,
+            "y": 126480000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 173352164,
+            "y": 126480000
+          },
+          "shape": 0,
+          "start": {
+            "x": 173352164,
+            "y": 126480000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 173960000,
+            "y": 126370000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 172960000,
+            "y": 125870000
+          },
+          "shape": 1,
+          "start": {
+            "x": 172960000,
+            "y": 125870000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 174370000,
+            "y": 126580000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 172550000,
+            "y": 125660000
+          },
+          "shape": 1,
+          "start": {
+            "x": 172550000,
+            "y": 125660000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 172980000,
+            "y": 126120000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 173940000,
+            "y": 126120000
+          }
+        }
+      ],
+      "position": {
+        "x": 173460000,
+        "y": 126120000
+      },
+      "reference": "C10",
+      "uuid": "6dc695b1-dcf7-55c7-92a1-5312884859ca",
+      "value": "1nF C0G"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 176910000,
+            "y": 128130000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 177017836,
+            "y": 127770000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 176802164,
+            "y": 127770000
+          },
+          "shape": 0,
+          "start": {
+            "x": 176802164,
+            "y": 127770000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 177017836,
+            "y": 128490000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 176802164,
+            "y": 128490000
+          },
+          "shape": 0,
+          "start": {
+            "x": 176802164,
+            "y": 128490000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 177410000,
+            "y": 128380000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 176410000,
+            "y": 127880000
+          },
+          "shape": 1,
+          "start": {
+            "x": 176410000,
+            "y": 127880000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 177820000,
+            "y": 128590000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 176000000,
+            "y": 127670000
+          },
+          "shape": 1,
+          "start": {
+            "x": 176000000,
+            "y": 127670000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 176430000,
+            "y": 128130000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 177390000,
+            "y": 128130000
+          }
+        }
+      ],
+      "position": {
+        "x": 176910000,
+        "y": 128130000
+      },
+      "reference": "C11",
+      "uuid": "36f080c8-17ef-57b1-b001-24d473f409c3",
+      "value": "100pF C0G"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 181080000,
+            "y": 130440000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 181187836,
+            "y": 130080000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 180972164,
+            "y": 130080000
+          },
+          "shape": 0,
+          "start": {
+            "x": 180972164,
+            "y": 130080000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 181187836,
+            "y": 130800000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 180972164,
+            "y": 130800000
+          },
+          "shape": 0,
+          "start": {
+            "x": 180972164,
+            "y": 130800000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 181580000,
+            "y": 130690000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 180580000,
+            "y": 130190000
+          },
+          "shape": 1,
+          "start": {
+            "x": 180580000,
+            "y": 130190000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 181990000,
+            "y": 130900000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 180170000,
+            "y": 129980000
+          },
+          "shape": 1,
+          "start": {
+            "x": 180170000,
+            "y": 129980000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 180600000,
+            "y": 130440000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 181560000,
+            "y": 130440000
+          }
+        }
+      ],
+      "position": {
+        "x": 181080000,
+        "y": 130440000
+      },
+      "reference": "C14",
+      "uuid": "492418e2-b725-5008-966d-c63eea6f9c91",
+      "value": "100nF"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0603_1608Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 153070000,
+            "y": 98720000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153210580,
+            "y": 98210000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 152929420,
+            "y": 98210000
+          },
+          "shape": 0,
+          "start": {
+            "x": 152929420,
+            "y": 98210000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153210580,
+            "y": 99230000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 152929420,
+            "y": 99230000
+          },
+          "shape": 0,
+          "start": {
+            "x": 152929420,
+            "y": 99230000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153870000,
+            "y": 99120000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 152270000,
+            "y": 98320000
+          },
+          "shape": 1,
+          "start": {
+            "x": 152270000,
+            "y": 98320000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 154550000,
+            "y": 99450000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 151590000,
+            "y": 97990000
+          },
+          "shape": 1,
+          "start": {
+            "x": 151590000,
+            "y": 97990000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 152295000,
+            "y": 98720000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 153845000,
+            "y": 98720000
+          }
+        }
+      ],
+      "position": {
+        "x": 153070000,
+        "y": 98720000
+      },
+      "reference": "C9",
+      "uuid": "88196b39-ebbf-545d-af5d-29d915e5febd",
+      "value": "1uF"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0603_1608Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 164980000,
+            "y": 121120000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 165120580,
+            "y": 120610000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 164839420,
+            "y": 120610000
+          },
+          "shape": 0,
+          "start": {
+            "x": 164839420,
+            "y": 120610000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 165120580,
+            "y": 121630000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 164839420,
+            "y": 121630000
+          },
+          "shape": 0,
+          "start": {
+            "x": 164839420,
+            "y": 121630000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 165780000,
+            "y": 121520000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 164180000,
+            "y": 120720000
+          },
+          "shape": 1,
+          "start": {
+            "x": 164180000,
+            "y": 120720000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 166460000,
+            "y": 121850000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 163500000,
+            "y": 120390000
+          },
+          "shape": 1,
+          "start": {
+            "x": 163500000,
+            "y": 120390000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 164205000,
+            "y": 121120000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 165755000,
+            "y": 121120000
+          }
+        }
+      ],
+      "position": {
+        "x": 164980000,
+        "y": 121120000
+      },
+      "reference": "C1",
+      "uuid": "1ef4a3b7-81ec-5a47-8b7f-9f08c2fe108b",
+      "value": "4.7nF C0G"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0603_1608Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 178640000,
+            "y": 130170000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 178780580,
+            "y": 129660000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 178499420,
+            "y": 129660000
+          },
+          "shape": 0,
+          "start": {
+            "x": 178499420,
+            "y": 129660000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 178780580,
+            "y": 130680000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 178499420,
+            "y": 130680000
+          },
+          "shape": 0,
+          "start": {
+            "x": 178499420,
+            "y": 130680000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 179440000,
+            "y": 130570000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 177840000,
+            "y": 129770000
+          },
+          "shape": 1,
+          "start": {
+            "x": 177840000,
+            "y": 129770000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 180120000,
+            "y": 130900000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 177160000,
+            "y": 129440000
+          },
+          "shape": 1,
+          "start": {
+            "x": 177160000,
+            "y": 129440000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 177865000,
+            "y": 130170000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 179415000,
+            "y": 130170000
+          }
+        }
+      ],
+      "position": {
+        "x": 178640000,
+        "y": 130170000
+      },
+      "reference": "C2",
+      "uuid": "cf98c338-63e3-51ef-af5f-c390e22b31f1",
+      "value": "1uF"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0805_2012Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 172060000,
+            "y": 118955000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 172321252,
+            "y": 118220000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 171798748,
+            "y": 118220000
+          },
+          "shape": 0,
+          "start": {
+            "x": 171798748,
+            "y": 118220000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 172321252,
+            "y": 119690000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 171798748,
+            "y": 119690000
+          },
+          "shape": 0,
+          "start": {
+            "x": 171798748,
+            "y": 119690000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 173060000,
+            "y": 119580000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 171060000,
+            "y": 118330000
+          },
+          "shape": 1,
+          "start": {
+            "x": 171060000,
+            "y": 118330000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 173760000,
+            "y": 119935000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 170360000,
+            "y": 117975000
+          },
+          "shape": 1,
+          "start": {
+            "x": 170360000,
+            "y": 117975000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 171110000,
+            "y": 118955000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 173010000,
+            "y": 118955000
+          }
+        }
+      ],
+      "position": {
+        "x": 172060000,
+        "y": 118955000
+      },
+      "reference": "C13",
+      "uuid": "eae275ec-ea40-5d5c-8537-eb455b49cea5",
+      "value": "10uF"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Capacitor_SMD:C_0805_2012Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 174250000,
+            "y": 127610000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 174511252,
+            "y": 126875000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 173988748,
+            "y": 126875000
+          },
+          "shape": 0,
+          "start": {
+            "x": 173988748,
+            "y": 126875000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 174511252,
+            "y": 128345000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 173988748,
+            "y": 128345000
+          },
+          "shape": 0,
+          "start": {
+            "x": 173988748,
+            "y": 128345000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 175250000,
+            "y": 128235000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 173250000,
+            "y": 126985000
+          },
+          "shape": 1,
+          "start": {
+            "x": 173250000,
+            "y": 126985000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 175950000,
+            "y": 128590000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 172550000,
+            "y": 126630000
+          },
+          "shape": 1,
+          "start": {
+            "x": 172550000,
+            "y": 126630000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 173300000,
+            "y": 127610000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 175200000,
+            "y": 127610000
+          }
+        }
+      ],
+      "position": {
+        "x": 174250000,
+        "y": 127610000
+      },
+      "reference": "C15",
+      "uuid": "0c6506e0-3c18-58b7-9efc-8d2e77953bdd",
+      "value": "10uF"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 148500000,
+            "y": 105000000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 145460000,
+            "y": 130900000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 151540000,
+            "y": 130900000
+          },
+          "shape": 0,
+          "start": {
+            "x": 151540000,
+            "y": 130900000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 145460000,
+            "y": 79100000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 145460000,
+            "y": 130900000
+          },
+          "shape": 0,
+          "start": {
+            "x": 145460000,
+            "y": 130900000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 145900000,
+            "y": 130460000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 145900000,
+            "y": 79540000
+          },
+          "shape": 0,
+          "start": {
+            "x": 145900000,
+            "y": 79540000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 145960000,
+            "y": 130400000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 151040000,
+            "y": 130400000
+          },
+          "shape": 0,
+          "start": {
+            "x": 151040000,
+            "y": 130400000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 145960000,
+            "y": 79600000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 145960000,
+            "y": 130400000
+          },
+          "shape": 0,
+          "start": {
+            "x": 145960000,
+            "y": 130400000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 148500000,
+            "y": 79540000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 145900000,
+            "y": 79540000
+          },
+          "shape": 0,
+          "start": {
+            "x": 145900000,
+            "y": 79540000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 148500000,
+            "y": 82140000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 148500000,
+            "y": 79540000
+          },
+          "shape": 0,
+          "start": {
+            "x": 148500000,
+            "y": 79540000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 150040000,
+            "y": 79600000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 145960000,
+            "y": 79600000
+          },
+          "shape": 0,
+          "start": {
+            "x": 145960000,
+            "y": 79600000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 151040000,
+            "y": 130400000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 151040000,
+            "y": 80600000
+          },
+          "shape": 0,
+          "start": {
+            "x": 151040000,
+            "y": 80600000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 151040000,
+            "y": 80600000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 150040000,
+            "y": 79600000
+          },
+          "shape": 0,
+          "start": {
+            "x": 150040000,
+            "y": 79600000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 151100000,
+            "y": 130460000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 145900000,
+            "y": 130460000
+          },
+          "shape": 0,
+          "start": {
+            "x": 145900000,
+            "y": 130460000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 151100000,
+            "y": 130460000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 151100000,
+            "y": 82140000
+          },
+          "shape": 0,
+          "start": {
+            "x": 151100000,
+            "y": 82140000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 151100000,
+            "y": 79540000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 149770000,
+            "y": 79540000
+          },
+          "shape": 0,
+          "start": {
+            "x": 149770000,
+            "y": 79540000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 151100000,
+            "y": 80870000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 151100000,
+            "y": 79540000
+          },
+          "shape": 0,
+          "start": {
+            "x": 151100000,
+            "y": 79540000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 151100000,
+            "y": 82140000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 148500000,
+            "y": 82140000
+          },
+          "shape": 0,
+          "start": {
+            "x": 148500000,
+            "y": 82140000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 151540000,
+            "y": 130900000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 151540000,
+            "y": 79100000
+          },
+          "shape": 0,
+          "start": {
+            "x": 151540000,
+            "y": 79100000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 151540000,
+            "y": 79100000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 145460000,
+            "y": 79100000
+          },
+          "shape": 0,
+          "start": {
+            "x": 145460000,
+            "y": 79100000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 149770000,
+            "y": 80870000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "10",
+          "position": {
+            "x": 147230000,
+            "y": 91030000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "11",
+          "position": {
+            "x": 149770000,
+            "y": 93570000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "12",
+          "position": {
+            "x": 147230000,
+            "y": 93570000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "13",
+          "position": {
+            "x": 149770000,
+            "y": 96110000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "14",
+          "position": {
+            "x": 147230000,
+            "y": 96110000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "15",
+          "position": {
+            "x": 149770000,
+            "y": 98650000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "16",
+          "position": {
+            "x": 147230000,
+            "y": 98650000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "17",
+          "position": {
+            "x": 149770000,
+            "y": 101190000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "18",
+          "position": {
+            "x": 147230000,
+            "y": 101190000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "19",
+          "position": {
+            "x": 149770000,
+            "y": 103730000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 147230000,
+            "y": 80870000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "20",
+          "position": {
+            "x": 147230000,
+            "y": 103730000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "21",
+          "position": {
+            "x": 149770000,
+            "y": 106270000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "22",
+          "position": {
+            "x": 147230000,
+            "y": 106270000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "23",
+          "position": {
+            "x": 149770000,
+            "y": 108810000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "24",
+          "position": {
+            "x": 147230000,
+            "y": 108810000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "25",
+          "position": {
+            "x": 149770000,
+            "y": 111350000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "26",
+          "position": {
+            "x": 147230000,
+            "y": 111350000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "27",
+          "position": {
+            "x": 149770000,
+            "y": 113890000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "28",
+          "position": {
+            "x": 147230000,
+            "y": 113890000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "29",
+          "position": {
+            "x": 149770000,
+            "y": 116430000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "3",
+          "position": {
+            "x": 149770000,
+            "y": 83410000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "30",
+          "position": {
+            "x": 147230000,
+            "y": 116430000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "31",
+          "position": {
+            "x": 149770000,
+            "y": 118970000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "32",
+          "position": {
+            "x": 147230000,
+            "y": 118970000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "33",
+          "position": {
+            "x": 149770000,
+            "y": 121510000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "34",
+          "position": {
+            "x": 147230000,
+            "y": 121510000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "35",
+          "position": {
+            "x": 149770000,
+            "y": 124050000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "36",
+          "position": {
+            "x": 147230000,
+            "y": 124050000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "37",
+          "position": {
+            "x": 149770000,
+            "y": 126590000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "38",
+          "position": {
+            "x": 147230000,
+            "y": 126590000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "39",
+          "position": {
+            "x": 149770000,
+            "y": 129130000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "4",
+          "position": {
+            "x": 147230000,
+            "y": 83410000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "40",
+          "position": {
+            "x": 147230000,
+            "y": 129130000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "5",
+          "position": {
+            "x": 149770000,
+            "y": 85950000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "6",
+          "position": {
+            "x": 147230000,
+            "y": 85950000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "7",
+          "position": {
+            "x": 149770000,
+            "y": 88490000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "8",
+          "position": {
+            "x": 147230000,
+            "y": 88490000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "9",
+          "position": {
+            "x": 149770000,
+            "y": 91030000
+          }
+        }
+      ],
+      "position": {
+        "x": 149770000,
+        "y": 80870000
+      },
+      "reference": "J2",
+      "uuid": "9100ccbe-8ae5-509d-b958-56c0f6279cc8",
+      "value": "2.54mm 20 x 2 THT Vertical Female"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 163740000,
+            "y": 113205000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 163893641,
+            "y": 112825000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 163586359,
+            "y": 112825000
+          },
+          "shape": 0,
+          "start": {
+            "x": 163586359,
+            "y": 112825000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 163893641,
+            "y": 113585000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 163586359,
+            "y": 113585000
+          },
+          "shape": 0,
+          "start": {
+            "x": 163586359,
+            "y": 113585000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 164265000,
+            "y": 113475000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 163215000,
+            "y": 112935000
+          },
+          "shape": 1,
+          "start": {
+            "x": 163215000,
+            "y": 112935000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 164670000,
+            "y": 113675000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 162810000,
+            "y": 112735000
+          },
+          "shape": 1,
+          "start": {
+            "x": 162810000,
+            "y": 112735000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 163230000,
+            "y": 113205000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 164250000,
+            "y": 113205000
+          }
+        }
+      ],
+      "position": {
+        "x": 163740000,
+        "y": 113205000
+      },
+      "reference": "R6",
+      "uuid": "a69e19c5-1806-5675-b11c-2e778912274c",
+      "value": "47k"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 165255000,
+            "y": 108340000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 165408641,
+            "y": 107960000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 165101359,
+            "y": 107960000
+          },
+          "shape": 0,
+          "start": {
+            "x": 165101359,
+            "y": 107960000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 165408641,
+            "y": 108720000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 165101359,
+            "y": 108720000
+          },
+          "shape": 0,
+          "start": {
+            "x": 165101359,
+            "y": 108720000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 165780000,
+            "y": 108610000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 164730000,
+            "y": 108070000
+          },
+          "shape": 1,
+          "start": {
+            "x": 164730000,
+            "y": 108070000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 166185000,
+            "y": 108810000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 164325000,
+            "y": 107870000
+          },
+          "shape": 1,
+          "start": {
+            "x": 164325000,
+            "y": 107870000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 164745000,
+            "y": 108340000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 165765000,
+            "y": 108340000
+          }
+        }
+      ],
+      "position": {
+        "x": 165255000,
+        "y": 108340000
+      },
+      "reference": "R10",
+      "uuid": "19a50d5d-9252-50ac-8531-0b7b5133aad8",
+      "value": "100k"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 168350000,
+            "y": 115515000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 168503641,
+            "y": 115135000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 168196359,
+            "y": 115135000
+          },
+          "shape": 0,
+          "start": {
+            "x": 168196359,
+            "y": 115135000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 168503641,
+            "y": 115895000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 168196359,
+            "y": 115895000
+          },
+          "shape": 0,
+          "start": {
+            "x": 168196359,
+            "y": 115895000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 168875000,
+            "y": 115785000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 167825000,
+            "y": 115245000
+          },
+          "shape": 1,
+          "start": {
+            "x": 167825000,
+            "y": 115245000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 169280000,
+            "y": 115985000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 167420000,
+            "y": 115045000
+          },
+          "shape": 1,
+          "start": {
+            "x": 167420000,
+            "y": 115045000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 167840000,
+            "y": 115515000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 168860000,
+            "y": 115515000
+          }
+        }
+      ],
+      "position": {
+        "x": 168350000,
+        "y": 115515000
+      },
+      "reference": "R7",
+      "uuid": "de6e3c9b-a451-5fcf-895b-b70dd3d0f050",
+      "value": "100"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 171290000,
+            "y": 117455000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 171443641,
+            "y": 117075000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 171136359,
+            "y": 117075000
+          },
+          "shape": 0,
+          "start": {
+            "x": 171136359,
+            "y": 117075000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 171443641,
+            "y": 117835000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 171136359,
+            "y": 117835000
+          },
+          "shape": 0,
+          "start": {
+            "x": 171136359,
+            "y": 117835000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 171815000,
+            "y": 117725000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 170765000,
+            "y": 117185000
+          },
+          "shape": 1,
+          "start": {
+            "x": 170765000,
+            "y": 117185000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 172220000,
+            "y": 117925000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 170360000,
+            "y": 116985000
+          },
+          "shape": 1,
+          "start": {
+            "x": 170360000,
+            "y": 116985000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 170780000,
+            "y": 117455000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 171800000,
+            "y": 117455000
+          }
+        }
+      ],
+      "position": {
+        "x": 171290000,
+        "y": 117455000
+      },
+      "reference": "R8",
+      "uuid": "2ddf716a-a26e-5223-821a-baee18e7d0fa",
+      "value": "100"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 174740000,
+            "y": 119465000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 174893641,
+            "y": 119085000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 174586359,
+            "y": 119085000
+          },
+          "shape": 0,
+          "start": {
+            "x": 174586359,
+            "y": 119085000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 174893641,
+            "y": 119845000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 174586359,
+            "y": 119845000
+          },
+          "shape": 0,
+          "start": {
+            "x": 174586359,
+            "y": 119845000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 175265000,
+            "y": 119735000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 174215000,
+            "y": 119195000
+          },
+          "shape": 1,
+          "start": {
+            "x": 174215000,
+            "y": 119195000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 175670000,
+            "y": 119935000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 173810000,
+            "y": 118995000
+          },
+          "shape": 1,
+          "start": {
+            "x": 173810000,
+            "y": 118995000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 174230000,
+            "y": 119465000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 175250000,
+            "y": 119465000
+          }
+        }
+      ],
+      "position": {
+        "x": 174740000,
+        "y": 119465000
+      },
+      "reference": "R9",
+      "uuid": "6a553102-5c96-5c00-af52-7a8ce6468c2e",
+      "value": "100k"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Resistor_SMD:R_0603_1608Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 157680000,
+            "y": 101030000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 157917258,
+            "y": 100507500
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 157442742,
+            "y": 100507500
+          },
+          "shape": 0,
+          "start": {
+            "x": 157442742,
+            "y": 100507500
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 157917258,
+            "y": 101552500
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 157442742,
+            "y": 101552500
+          },
+          "shape": 0,
+          "start": {
+            "x": 157442742,
+            "y": 101552500
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 158480000,
+            "y": 101442500
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 156880000,
+            "y": 100617500
+          },
+          "shape": 1,
+          "start": {
+            "x": 156880000,
+            "y": 100617500
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 159160000,
+            "y": 101760000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 156200000,
+            "y": 100300000
+          },
+          "shape": 1,
+          "start": {
+            "x": 156200000,
+            "y": 100300000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 156855000,
+            "y": 101030000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 158505000,
+            "y": 101030000
+          }
+        }
+      ],
+      "position": {
+        "x": 157680000,
+        "y": 101030000
+      },
+      "reference": "FB1",
+      "uuid": "cd345d51-ff44-5966-aad0-48e3036cccc6",
+      "value": "600 100MHz"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Resistor_SMD:R_0603_1608Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 161195000,
+            "y": 105770000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 161432258,
+            "y": 105247500
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 160957742,
+            "y": 105247500
+          },
+          "shape": 0,
+          "start": {
+            "x": 160957742,
+            "y": 105247500
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 161432258,
+            "y": 106292500
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 160957742,
+            "y": 106292500
+          },
+          "shape": 0,
+          "start": {
+            "x": 160957742,
+            "y": 106292500
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 161995000,
+            "y": 106182500
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 160395000,
+            "y": 105357500
+          },
+          "shape": 1,
+          "start": {
+            "x": 160395000,
+            "y": 105357500
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 162675000,
+            "y": 106500000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 159715000,
+            "y": 105040000
+          },
+          "shape": 1,
+          "start": {
+            "x": 159715000,
+            "y": 105040000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 160370000,
+            "y": 105770000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 162020000,
+            "y": 105770000
+          }
+        }
+      ],
+      "position": {
+        "x": 161195000,
+        "y": 105770000
+      },
+      "reference": "R5",
+      "uuid": "a89cfafe-d553-54e8-88d1-2266387810a2",
+      "value": "10k 0.1%"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Resistor_SMD:R_1206_3216Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 153870000,
+            "y": 100630000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 154597064,
+            "y": 101540000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 153142936,
+            "y": 101540000
+          },
+          "shape": 0,
+          "start": {
+            "x": 153142936,
+            "y": 101540000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 154597064,
+            "y": 99720000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 153142936,
+            "y": 99720000
+          },
+          "shape": 0,
+          "start": {
+            "x": 153142936,
+            "y": 99720000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 155470000,
+            "y": 101430000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 152270000,
+            "y": 99830000
+          },
+          "shape": 1,
+          "start": {
+            "x": 152270000,
+            "y": 99830000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 156150000,
+            "y": 101760000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 151590000,
+            "y": 99500000
+          },
+          "shape": 1,
+          "start": {
+            "x": 151590000,
+            "y": 99500000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 152407500,
+            "y": 100630000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 155332500,
+            "y": 100630000
+          }
+        }
+      ],
+      "position": {
+        "x": 153870000,
+        "y": 100630000
+      },
+      "reference": "R2",
+      "uuid": "cda8dfca-6e8a-59fd-87a2-5ff0162348de",
+      "value": "1M 0.1% 200V"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Resistor_SMD:R_1206_3216Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 161995000,
+            "y": 107680000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 162722064,
+            "y": 106770000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 161267936,
+            "y": 106770000
+          },
+          "shape": 0,
+          "start": {
+            "x": 161267936,
+            "y": 106770000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 162722064,
+            "y": 108590000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 161267936,
+            "y": 108590000
+          },
+          "shape": 0,
+          "start": {
+            "x": 161267936,
+            "y": 108590000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 163595000,
+            "y": 108480000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 160395000,
+            "y": 106880000
+          },
+          "shape": 1,
+          "start": {
+            "x": 160395000,
+            "y": 106880000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 164275000,
+            "y": 108810000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 159715000,
+            "y": 106550000
+          },
+          "shape": 1,
+          "start": {
+            "x": 159715000,
+            "y": 106550000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 160532500,
+            "y": 107680000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 163457500,
+            "y": 107680000
+          }
+        }
+      ],
+      "position": {
+        "x": 161995000,
+        "y": 107680000
+      },
+      "reference": "R3",
+      "uuid": "ea192552-2289-5a86-b9dd-34d3ddb7fbc7",
+      "value": "1M 0.1% 200V"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Resistor_SMD:R_1206_3216Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 165090000,
+            "y": 114855000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 165817064,
+            "y": 113945000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 164362936,
+            "y": 113945000
+          },
+          "shape": 0,
+          "start": {
+            "x": 164362936,
+            "y": 113945000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 165817064,
+            "y": 115765000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 164362936,
+            "y": 115765000
+          },
+          "shape": 0,
+          "start": {
+            "x": 164362936,
+            "y": 115765000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 166690000,
+            "y": 115655000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 163490000,
+            "y": 114055000
+          },
+          "shape": 1,
+          "start": {
+            "x": 163490000,
+            "y": 114055000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 167370000,
+            "y": 115985000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 162810000,
+            "y": 113725000
+          },
+          "shape": 1,
+          "start": {
+            "x": 162810000,
+            "y": 113725000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 163627500,
+            "y": 114855000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 166552500,
+            "y": 114855000
+          }
+        }
+      ],
+      "position": {
+        "x": 165090000,
+        "y": 114855000
+      },
+      "reference": "R4",
+      "uuid": "30febd0f-ae2d-52b9-98ec-b3745c488391",
+      "value": "1M 0.1% 200V"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "stdlib_kicad-footprints_Resistor_SMD:R_1206_3216Metric",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 174830000,
+            "y": 129770000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 175557064,
+            "y": 128860000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 174102936,
+            "y": 128860000
+          },
+          "shape": 0,
+          "start": {
+            "x": 174102936,
+            "y": 128860000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 175557064,
+            "y": 130680000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 174102936,
+            "y": 130680000
+          },
+          "shape": 0,
+          "start": {
+            "x": 174102936,
+            "y": 130680000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 176430000,
+            "y": 130570000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 173230000,
+            "y": 128970000
+          },
+          "shape": 1,
+          "start": {
+            "x": 173230000,
+            "y": 128970000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 177110000,
+            "y": 130900000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 172550000,
+            "y": 128640000
+          },
+          "shape": 1,
+          "start": {
+            "x": 172550000,
+            "y": 128640000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 173367500,
+            "y": 129770000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 176292500,
+            "y": 129770000
+          }
+        }
+      ],
+      "position": {
+        "x": 174830000,
+        "y": 129770000
+      },
+      "reference": "R1",
+      "uuid": "d527c2b8-3606-5386-bbed-5a45ed7b31a6",
+      "value": "1M 0.1% 200V"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "workspace_footprints:Fuse_Littelfuse_372_D8.50mm",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 168000000,
+            "y": 126400000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 172250000,
+            "y": 126400000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 168000000,
+            "y": 126400000
+          },
+          "shape": 3,
+          "start": {
+            "x": 168000000,
+            "y": 126400000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 172360000,
+            "y": 126400000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 168000000,
+            "y": 126400000
+          },
+          "shape": 3,
+          "start": {
+            "x": 168000000,
+            "y": 126400000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 172500000,
+            "y": 126400000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 168000000,
+            "y": 126400000
+          },
+          "shape": 3,
+          "start": {
+            "x": 168000000,
+            "y": 126400000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 165460000,
+            "y": 126400000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 170540000,
+            "y": 126400000
+          }
+        }
+      ],
+      "position": {
+        "x": 165460000,
+        "y": 126400000
+      },
+      "reference": "U1",
+      "uuid": "a0b0bef3-4963-557c-8db3-6dd9722142f6",
+      "value": "37201000410"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "workspace_footprints:RV_Disc_D7mm_W3.4mm_P5mm",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 166560000,
+            "y": 117985000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 162810000,
+            "y": 119935000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 162810000,
+            "y": 116035000
+          },
+          "shape": 0,
+          "start": {
+            "x": 162810000,
+            "y": 116035000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 163060000,
+            "y": 119685000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 163060000,
+            "y": 116285000
+          },
+          "shape": 0,
+          "start": {
+            "x": 163060000,
+            "y": 116285000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 163060000,
+            "y": 119685000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 163060000,
+            "y": 116285000
+          },
+          "shape": 0,
+          "start": {
+            "x": 163060000,
+            "y": 116285000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 150000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 170060000,
+            "y": 116285000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 163060000,
+            "y": 116285000
+          },
+          "shape": 0,
+          "start": {
+            "x": 163060000,
+            "y": 116285000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 170060000,
+            "y": 116285000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 163060000,
+            "y": 116285000
+          },
+          "shape": 0,
+          "start": {
+            "x": 163060000,
+            "y": 116285000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 150000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 170060000,
+            "y": 119685000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 163060000,
+            "y": 119685000
+          },
+          "shape": 0,
+          "start": {
+            "x": 163060000,
+            "y": 119685000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 170060000,
+            "y": 119685000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 170060000,
+            "y": 116285000
+          },
+          "shape": 0,
+          "start": {
+            "x": 170060000,
+            "y": 116285000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 170060000,
+            "y": 119685000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 163060000,
+            "y": 119685000
+          },
+          "shape": 0,
+          "start": {
+            "x": 163060000,
+            "y": 119685000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 150000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 170060000,
+            "y": 119685000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 170060000,
+            "y": 116285000
+          },
+          "shape": 0,
+          "start": {
+            "x": 170060000,
+            "y": 116285000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 150000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 170310000,
+            "y": 116035000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 162810000,
+            "y": 116035000
+          },
+          "shape": 0,
+          "start": {
+            "x": 162810000,
+            "y": 116035000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 170310000,
+            "y": 119935000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 162810000,
+            "y": 119935000
+          },
+          "shape": 0,
+          "start": {
+            "x": 162810000,
+            "y": 119935000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 170310000,
+            "y": 119935000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 170310000,
+            "y": 116035000
+          },
+          "shape": 0,
+          "start": {
+            "x": 170310000,
+            "y": 116035000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 164060000,
+            "y": 117335000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 169060000,
+            "y": 118635000
+          }
+        }
+      ],
+      "position": {
+        "x": 164060000,
+        "y": 117335000
+      },
+      "reference": "U3",
+      "uuid": "54e4bad5-8a3c-5179-82d2-6dd140e58ca7",
+      "value": "S07K275"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "workspace_footprints:SOIC-16W_7.5x10.3mm_P1.27mm",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 157520000,
+            "y": 125500000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 0,
+            "y": 0
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 154770000,
+            "y": 120350000
+          },
+          "shape": 4,
+          "start": {
+            "x": 0,
+            "y": 0
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 0,
+            "y": 0
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 152870000,
+            "y": 120490000
+          },
+          "shape": 4,
+          "start": {
+            "x": 0,
+            "y": 0
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 151590000,
+            "y": 120500000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 151590000,
+            "y": 130500000
+          },
+          "shape": 0,
+          "start": {
+            "x": 151590000,
+            "y": 130500000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 151590000,
+            "y": 130500000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 153520000,
+            "y": 130500000
+          },
+          "shape": 0,
+          "start": {
+            "x": 153520000,
+            "y": 130500000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153520000,
+            "y": 120100000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 153520000,
+            "y": 120500000
+          },
+          "shape": 0,
+          "start": {
+            "x": 153520000,
+            "y": 120500000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153520000,
+            "y": 120500000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 151590000,
+            "y": 120500000
+          },
+          "shape": 0,
+          "start": {
+            "x": 151590000,
+            "y": 120500000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153520000,
+            "y": 130500000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 153520000,
+            "y": 130900000
+          },
+          "shape": 0,
+          "start": {
+            "x": 153520000,
+            "y": 130900000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153520000,
+            "y": 130900000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 161520000,
+            "y": 130900000
+          },
+          "shape": 0,
+          "start": {
+            "x": 161520000,
+            "y": 130900000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153660000,
+            "y": 120240000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 153660000,
+            "y": 120495000
+          },
+          "shape": 0,
+          "start": {
+            "x": 153660000,
+            "y": 120495000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153660000,
+            "y": 130505000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 153660000,
+            "y": 130760000
+          },
+          "shape": 0,
+          "start": {
+            "x": 153660000,
+            "y": 130760000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153660000,
+            "y": 130760000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 161380000,
+            "y": 130760000
+          },
+          "shape": 0,
+          "start": {
+            "x": 161380000,
+            "y": 130760000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 161380000,
+            "y": 120240000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 153660000,
+            "y": 120240000
+          },
+          "shape": 0,
+          "start": {
+            "x": 153660000,
+            "y": 120240000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 161380000,
+            "y": 120495000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 161380000,
+            "y": 120240000
+          },
+          "shape": 0,
+          "start": {
+            "x": 161380000,
+            "y": 120240000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 161380000,
+            "y": 130760000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 161380000,
+            "y": 130505000
+          },
+          "shape": 0,
+          "start": {
+            "x": 161380000,
+            "y": 130505000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 161520000,
+            "y": 120100000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 153520000,
+            "y": 120100000
+          },
+          "shape": 0,
+          "start": {
+            "x": 153520000,
+            "y": 120100000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 161520000,
+            "y": 120500000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 161520000,
+            "y": 120100000
+          },
+          "shape": 0,
+          "start": {
+            "x": 161520000,
+            "y": 120100000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 161520000,
+            "y": 130500000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 163450000,
+            "y": 130500000
+          },
+          "shape": 0,
+          "start": {
+            "x": 163450000,
+            "y": 130500000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 161520000,
+            "y": 130900000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 161520000,
+            "y": 130500000
+          },
+          "shape": 0,
+          "start": {
+            "x": 161520000,
+            "y": 130500000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 163450000,
+            "y": 120500000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 161520000,
+            "y": 120500000
+          },
+          "shape": 0,
+          "start": {
+            "x": 161520000,
+            "y": 120500000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 163450000,
+            "y": 130500000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 163450000,
+            "y": 120500000
+          },
+          "shape": 0,
+          "start": {
+            "x": 163450000,
+            "y": 120500000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 152870000,
+            "y": 121055000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "10",
+          "position": {
+            "x": 162170000,
+            "y": 128675000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "11",
+          "position": {
+            "x": 162170000,
+            "y": 127405000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "12",
+          "position": {
+            "x": 162170000,
+            "y": 126135000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "13",
+          "position": {
+            "x": 162170000,
+            "y": 124865000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "14",
+          "position": {
+            "x": 162170000,
+            "y": 123595000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "15",
+          "position": {
+            "x": 162170000,
+            "y": 122325000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "16",
+          "position": {
+            "x": 162170000,
+            "y": 121055000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 152870000,
+            "y": 122325000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "3",
+          "position": {
+            "x": 152870000,
+            "y": 123595000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "4",
+          "position": {
+            "x": 152870000,
+            "y": 124865000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "5",
+          "position": {
+            "x": 152870000,
+            "y": 126135000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "6",
+          "position": {
+            "x": 152870000,
+            "y": 127405000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "7",
+          "position": {
+            "x": 152870000,
+            "y": 128675000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "8",
+          "position": {
+            "x": 152870000,
+            "y": 129945000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "9",
+          "position": {
+            "x": 162170000,
+            "y": 129945000
+          }
+        }
+      ],
+      "position": {
+        "x": 157520000,
+        "y": 125500000
+      },
+      "reference": "U4",
+      "uuid": "bb9170a7-68d4-539c-bed9-f036cbc8d7db",
+      "value": "AMC3330DWER"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "workspace_footprints:TSSOP-20_4.4x6.5mm_P0.65mm",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 155815000,
+            "y": 105310000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 0,
+            "y": 0
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 154615000,
+            "y": 102060000
+          },
+          "shape": 4,
+          "start": {
+            "x": 0,
+            "y": 0
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 0,
+            "y": 0
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 151955000,
+            "y": 102380000
+          },
+          "shape": 4,
+          "start": {
+            "x": 0,
+            "y": 0
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 151965000,
+            "y": 101930000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 151965000,
+            "y": 108690000
+          },
+          "shape": 0,
+          "start": {
+            "x": 151965000,
+            "y": 108690000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 151965000,
+            "y": 108690000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 153365000,
+            "y": 108690000
+          },
+          "shape": 0,
+          "start": {
+            "x": 153365000,
+            "y": 108690000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153365000,
+            "y": 101810000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 153365000,
+            "y": 101930000
+          },
+          "shape": 0,
+          "start": {
+            "x": 153365000,
+            "y": 101930000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153365000,
+            "y": 101930000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 151965000,
+            "y": 101930000
+          },
+          "shape": 0,
+          "start": {
+            "x": 151965000,
+            "y": 101930000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153365000,
+            "y": 108690000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 153365000,
+            "y": 108810000
+          },
+          "shape": 0,
+          "start": {
+            "x": 153365000,
+            "y": 108810000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153365000,
+            "y": 108810000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 158265000,
+            "y": 108810000
+          },
+          "shape": 0,
+          "start": {
+            "x": 158265000,
+            "y": 108810000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153505000,
+            "y": 108695000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 158125000,
+            "y": 108695000
+          },
+          "shape": 0,
+          "start": {
+            "x": 158125000,
+            "y": 108695000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 158125000,
+            "y": 101925000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 153505000,
+            "y": 101925000
+          },
+          "shape": 0,
+          "start": {
+            "x": 153505000,
+            "y": 101925000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 158265000,
+            "y": 101810000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 153365000,
+            "y": 101810000
+          },
+          "shape": 0,
+          "start": {
+            "x": 153365000,
+            "y": 101810000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 158265000,
+            "y": 101930000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 158265000,
+            "y": 101810000
+          },
+          "shape": 0,
+          "start": {
+            "x": 158265000,
+            "y": 101810000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 158265000,
+            "y": 108690000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 159665000,
+            "y": 108690000
+          },
+          "shape": 0,
+          "start": {
+            "x": 159665000,
+            "y": 108690000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 158265000,
+            "y": 108810000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 158265000,
+            "y": 108690000
+          },
+          "shape": 0,
+          "start": {
+            "x": 158265000,
+            "y": 108690000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 159665000,
+            "y": 101930000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 158265000,
+            "y": 101930000
+          },
+          "shape": 0,
+          "start": {
+            "x": 158265000,
+            "y": 101930000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 159665000,
+            "y": 108690000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 159665000,
+            "y": 101930000
+          },
+          "shape": 0,
+          "start": {
+            "x": 159665000,
+            "y": 101930000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 152952500,
+            "y": 102385000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "10",
+          "position": {
+            "x": 152952500,
+            "y": 108235000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "11",
+          "position": {
+            "x": 158677500,
+            "y": 108235000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "12",
+          "position": {
+            "x": 158677500,
+            "y": 107585000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "13",
+          "position": {
+            "x": 158677500,
+            "y": 106935000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "14",
+          "position": {
+            "x": 158677500,
+            "y": 106285000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "15",
+          "position": {
+            "x": 158677500,
+            "y": 105635000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "16",
+          "position": {
+            "x": 158677500,
+            "y": 104985000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "17",
+          "position": {
+            "x": 158677500,
+            "y": 104335000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "18",
+          "position": {
+            "x": 158677500,
+            "y": 103685000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "19",
+          "position": {
+            "x": 158677500,
+            "y": 103035000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 152952500,
+            "y": 103035000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "20",
+          "position": {
+            "x": 158677500,
+            "y": 102385000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "3",
+          "position": {
+            "x": 152952500,
+            "y": 103685000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "4",
+          "position": {
+            "x": 152952500,
+            "y": 104335000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "5",
+          "position": {
+            "x": 152952500,
+            "y": 104985000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "6",
+          "position": {
+            "x": 152952500,
+            "y": 105635000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "7",
+          "position": {
+            "x": 152952500,
+            "y": 106285000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "8",
+          "position": {
+            "x": 152952500,
+            "y": 106935000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "9",
+          "position": {
+            "x": 152952500,
+            "y": 107585000
+          }
+        }
+      ],
+      "position": {
+        "x": 155815000,
+        "y": 105310000
+      },
+      "reference": "U5",
+      "uuid": "36c85f89-8191-5cff-96a2-01503cd7115a",
+      "value": "MCP3561R-E/ST"
+    },
+    {
+      "dnp": false,
+      "exclude_from_bom": false,
+      "exclude_from_pos_files": false,
+      "footprint": "workspace_footprints:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "graphical_items": [
+        {
+          "angle": null,
+          "end": null,
+          "layer": "F.Fab",
+          "position": {
+            "x": 157170000,
+            "y": 117770000
+          },
+          "shape": null,
+          "start": null,
+          "text": "${REFERENCE}",
+          "type": "PCB_TEXT",
+          "width": null
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 0,
+            "y": 0
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 154630000,
+            "y": 119290000
+          },
+          "shape": 4,
+          "start": {
+            "x": 0,
+            "y": 0
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 151970000,
+            "y": 109250000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 151970000,
+            "y": 119290000
+          },
+          "shape": 0,
+          "start": {
+            "x": 151970000,
+            "y": 119290000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 151970000,
+            "y": 119290000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 154330000,
+            "y": 119290000
+          },
+          "shape": 0,
+          "start": {
+            "x": 154330000,
+            "y": 119290000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 152090000,
+            "y": 109370000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 152090000,
+            "y": 118670000
+          },
+          "shape": 0,
+          "start": {
+            "x": 152090000,
+            "y": 118670000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 152090000,
+            "y": 118670000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 152590000,
+            "y": 119170000
+          },
+          "shape": 0,
+          "start": {
+            "x": 152590000,
+            "y": 119170000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 152590000,
+            "y": 119170000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 162250000,
+            "y": 119170000
+          },
+          "shape": 0,
+          "start": {
+            "x": 162250000,
+            "y": 119170000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153492000,
+            "y": 115525000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 155585000,
+            "y": 113432000
+          },
+          "shape": 0,
+          "start": {
+            "x": 155585000,
+            "y": 113432000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 153675000,
+            "y": 115708000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 155768000,
+            "y": 113615000
+          },
+          "shape": 0,
+          "start": {
+            "x": 155768000,
+            "y": 113615000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 154930000,
+            "y": 119290000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 162370000,
+            "y": 119290000
+          },
+          "shape": 0,
+          "start": {
+            "x": 162370000,
+            "y": 119290000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 156130000,
+            "y": 114570000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 154630000,
+            "y": 114570000
+          },
+          "shape": 3,
+          "start": {
+            "x": 154630000,
+            "y": 114570000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 158572000,
+            "y": 115525000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 160665000,
+            "y": 113432000
+          },
+          "shape": 0,
+          "start": {
+            "x": 160665000,
+            "y": 113432000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 158755000,
+            "y": 115708000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 160848000,
+            "y": 113615000
+          },
+          "shape": 0,
+          "start": {
+            "x": 160848000,
+            "y": 113615000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 161210000,
+            "y": 114570000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 159710000,
+            "y": 114570000
+          },
+          "shape": 3,
+          "start": {
+            "x": 159710000,
+            "y": 114570000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 162250000,
+            "y": 109370000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 152090000,
+            "y": 109370000
+          },
+          "shape": 0,
+          "start": {
+            "x": 152090000,
+            "y": 109370000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 162250000,
+            "y": 112270000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 152090000,
+            "y": 112270000
+          },
+          "shape": 0,
+          "start": {
+            "x": 152090000,
+            "y": 112270000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 162250000,
+            "y": 117170000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 152090000,
+            "y": 117170000
+          },
+          "shape": 0,
+          "start": {
+            "x": 152090000,
+            "y": 117170000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 162250000,
+            "y": 118670000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 152090000,
+            "y": 118670000
+          },
+          "shape": 0,
+          "start": {
+            "x": 152090000,
+            "y": 118670000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 162250000,
+            "y": 119170000
+          },
+          "layer": "F.Fab",
+          "position": {
+            "x": 162250000,
+            "y": 109370000
+          },
+          "shape": 0,
+          "start": {
+            "x": 162250000,
+            "y": 109370000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 100000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 162370000,
+            "y": 109250000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 151970000,
+            "y": 109250000
+          },
+          "shape": 0,
+          "start": {
+            "x": 151970000,
+            "y": 109250000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 162370000,
+            "y": 112270000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 151970000,
+            "y": 112270000
+          },
+          "shape": 0,
+          "start": {
+            "x": 151970000,
+            "y": 112270000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 162370000,
+            "y": 117170000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 151970000,
+            "y": 117170000
+          },
+          "shape": 0,
+          "start": {
+            "x": 151970000,
+            "y": 117170000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 162370000,
+            "y": 118670000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 151970000,
+            "y": 118670000
+          },
+          "shape": 0,
+          "start": {
+            "x": 151970000,
+            "y": 118670000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 162370000,
+            "y": 119290000
+          },
+          "layer": "F.Silkscreen",
+          "position": {
+            "x": 162370000,
+            "y": 109250000
+          },
+          "shape": 0,
+          "start": {
+            "x": 162370000,
+            "y": 109250000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 120000
+        },
+        {
+          "angle": null,
+          "end": {
+            "x": 162760000,
+            "y": 119670000
+          },
+          "layer": "F.Courtyard",
+          "position": {
+            "x": 151590000,
+            "y": 108860000
+          },
+          "shape": 1,
+          "start": {
+            "x": 151590000,
+            "y": 108860000
+          },
+          "text": null,
+          "type": "PCB_SHAPE",
+          "width": 50000
+        }
+      ],
+      "group": null,
+      "layer": "F.Cu",
+      "locked": false,
+      "orientation": 0.0,
+      "pads": [
+        {
+          "layer": "F.Cu",
+          "name": "1",
+          "position": {
+            "x": 154630000,
+            "y": 114570000
+          }
+        },
+        {
+          "layer": "F.Cu",
+          "name": "2",
+          "position": {
+            "x": 159710000,
+            "y": 114570000
+          }
+        }
+      ],
+      "position": {
+        "x": 154630000,
+        "y": 114570000
+      },
+      "reference": "U2",
+      "uuid": "b41f0e40-6e2d-5762-aae6-ebde6de0375a",
+      "value": "1715721"
+    }
+  ],
+  "groups": [],
+  "tracks": [],
+  "vias": [],
+  "zones": []
+}

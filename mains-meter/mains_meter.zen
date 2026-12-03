@@ -1,0 +1,254 @@
+# ```pcb
+# [workspace]
+# pcb-version = "0.4"
+# ```
+"""220VAC 전압 계측 보드 (Raspberry Pi HAT 형태)
+
+신호 흐름:
+  AC L/N -> 퓨즈 -> 고저항 분압기(4 x 1MOhm + 10kOhm) -> AMC3330 (강화 절연, 이득 2)
+  -> RC 필터 -> MCP3561R (24bit 델타-시그마 ADC, 내부 2.4V 기준) -> SPI -> Raspberry Pi
+
+스케일링:
+  V_sense = V_line_peak * 10k / (4 x 1M + 10k) = V_line_peak / 401
+  AMC3330 선형 입력 +-1V  -> +-401V peak (283 Vrms) 까지 선형
+  AMC3330 클리핑 +-1.25V -> +-501V peak
+  220V +-10% (242 Vrms, 342 V peak) -> 0.853 V -> AMC 출력 차동 1.71 V
+  MCP3561R 입력 범위 (gain 1x, Vref 2.4V) = +-2.4V 차동 -> 여유 있음
+  => V_line = ADC_차동전압 / 2 * 401
+
+주의: 고압(1차) 영역은 Pi/저압 영역과 최소 8mm 이격(연면거리)을 레이아웃에서 확보할 것.
+"""
+
+load("@stdlib/interfaces.zen", "Spi")
+
+Resistor = Module("@stdlib/generics/Resistor.zen")
+Capacitor = Module("@stdlib/generics/Capacitor.zen")
+FerriteBead = Module("@stdlib/generics/FerriteBead.zen")
+PinHeader = Module("@stdlib/generics/PinHeader.zen")
+
+# ---------------------------------------------------------------------------
+# Nets
+# ---------------------------------------------------------------------------
+# 1차측 (AC, 위험 전압)
+AC_L_IN = Net("AC_L_IN")
+AC_L = Net("AC_L")          # 퓨즈 뒤
+AC_N = Net("AC_N")          # = AMC3330 HGND (고압측 기준)
+DIV_1 = Net("DIV_1")
+DIV_2 = Net("DIV_2")
+DIV_3 = Net("DIV_3")
+SENSE = Net("V_SENSE")       # AMC3330 INP
+HGND = AC_N
+DCDC_OUT = Net("HS_DCDC_OUT")
+HLDO_OUT = Net("HS_LDO_OUT")
+
+# 2차측 (저압, Pi 쪽)
+V5 = Power("+5V")
+V3V3 = Power("+3V3")
+AVDD = Power("AVDD")
+GND = Ground("GND")
+LS_LDO = Net("LS_LDO_OUT")
+AMC_OUTP = Net("AMC_OUTP")
+AMC_OUTN = Net("AMC_OUTN")
+ADC_CH0 = Net("ADC_CH0")
+ADC_CH1 = Net("ADC_CH1")
+VREF = Net("VREF")
+AMC_DIAG = Net("AMC_DIAG")
+ADC_IRQ = Net("ADC_IRQ")
+ADC_MCLK = Net("ADC_MCLK")
+SPI = Spi("ADC")
+
+# ---------------------------------------------------------------------------
+# 1차측: 입력 단자, 퓨즈, 바리스터
+# ---------------------------------------------------------------------------
+Component(
+    name="J1",
+    footprint=File("footprints/TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.kicad_mod"),
+    symbol=Symbol(name="AC_IN", definition=[("L", ["1"]), ("N", ["2"])]),
+    part=Part(mpn="1715721", manufacturer="Phoenix Contact"),
+    pins={"L": AC_L_IN, "N": AC_N},
+)
+
+Component(
+    name="F1",
+    footprint=File("footprints/Fuse_Littelfuse_372_D8.50mm.kicad_mod"),
+    symbol=Symbol(name="Fuse", definition=[("1", ["1"]), ("2", ["2"])]),
+    part=Part(mpn="37201000410", manufacturer="Littelfuse"),  # TR5 100mA 250VAC slow
+    pins={"1": AC_L_IN, "2": AC_L},
+)
+
+Component(
+    name="RV1",
+    footprint=File("footprints/RV_Disc_D7mm_W3.4mm_P5mm.kicad_mod"),
+    symbol=Symbol(name="Varistor", definition=[("1", ["1"]), ("2", ["2"])]),
+    part=Part(mpn="S07K275", manufacturer="TDK EPCOS"),  # 275VAC MOV
+    pins={"1": AC_L, "2": AC_N},
+)
+
+# ---------------------------------------------------------------------------
+# 1차측: 고저항 분압기 (1206, 각 소자당 약 100V peak만 걸리도록 4개 직렬)
+# ---------------------------------------------------------------------------
+Resistor(name="R1", value="1Mohm 0.1%", package="1206", voltage="200V", P1=AC_L, P2=DIV_1)
+Resistor(name="R2", value="1Mohm 0.1%", package="1206", voltage="200V", P1=DIV_1, P2=DIV_2)
+Resistor(name="R3", value="1Mohm 0.1%", package="1206", voltage="200V", P1=DIV_2, P2=DIV_3)
+Resistor(name="R4", value="1Mohm 0.1%", package="1206", voltage="200V", P1=DIV_3, P2=SENSE)
+# 센스 저항: AMC3330 INP-INN 사이 (데이터시트 표 8-2 의 RSNS)
+Resistor(name="R5", value="10kohm 0.1%", package="0603", P1=SENSE, P2=HGND)
+# 입력 RC 필터 (10k || 4.7nF -> fc 약 3.4kHz, 50/60Hz 고조파 측정 가능)
+Capacitor(name="C1", value="4.7nF", package="0603", dielectric="C0G", P1=SENSE, P2=HGND)
+
+# ---------------------------------------------------------------------------
+# AMC3330 절연 증폭기 (TI, SOIC-16 DWE)
+# ---------------------------------------------------------------------------
+Component(
+    name="U1",
+    footprint=File("footprints/SOIC-16W_7.5x10.3mm_P1.27mm.kicad_mod"),
+    symbol=Symbol(
+        name="AMC3330",
+        definition=[
+            ("DCDC_OUT", ["1"]),
+            ("DCDC_HGND", ["2"]),
+            ("HLDO_IN", ["3"]),
+            ("NC", ["4"]),
+            ("HLDO_OUT", ["5"]),
+            ("INP", ["6"]),
+            ("INN", ["7"]),
+            ("HGND", ["8"]),
+            ("GND", ["9"]),
+            ("OUTN", ["10"]),
+            ("OUTP", ["11"]),
+            ("VDD", ["12"]),
+            ("LDO_OUT", ["13"]),
+            ("~{DIAG}", ["14"]),
+            ("DCDC_GND", ["15"]),
+            ("DCDC_IN", ["16"]),
+        ],
+    ),
+    part=Part(mpn="AMC3330DWER", manufacturer="Texas Instruments"),
+    pins={
+        "DCDC_OUT": DCDC_OUT,
+        "DCDC_HGND": HGND,
+        "HLDO_IN": DCDC_OUT,
+        "NC": HGND,
+        "HLDO_OUT": HLDO_OUT,
+        "INP": SENSE,
+        "INN": HGND,
+        "HGND": HGND,
+        "GND": GND,
+        "OUTN": AMC_OUTN,
+        "OUTP": AMC_OUTP,
+        "VDD": V5,
+        "LDO_OUT": LS_LDO,
+        "~{DIAG}": AMC_DIAG,
+        "DCDC_GND": GND,
+        "DCDC_IN": LS_LDO,
+    },
+)
+
+# AMC3330 디커플링 (데이터시트 그림 9-1)
+Capacitor(name="C2", value="1uF", package="0603", P1=DCDC_OUT, P2=HGND)     # 고압측 DC/DC
+Capacitor(name="C3", value="1nF", package="0402", P1=DCDC_OUT, P2=HGND)
+Capacitor(name="C4", value="100nF", package="0402", P1=DCDC_OUT, P2=HGND)   # HLDO_IN
+Capacitor(name="C5", value="100nF", package="0402", P1=HLDO_OUT, P2=HGND)   # 고압측 LDO
+Capacitor(name="C6", value="1nF", package="0402", P1=HLDO_OUT, P2=HGND)
+Capacitor(name="C7", value="100nF", package="0402", P1=LS_LDO, P2=GND)      # 저압측 DC/DC 입력
+Capacitor(name="C8", value="1nF", package="0402", P1=V5, P2=GND)            # VDD
+Capacitor(name="C9", value="1uF", package="0603", P1=V5, P2=GND)
+# DIAG: 오픈 드레인 -> Pi GPIO는 3.3V 이므로 3V3로 풀업
+Resistor(name="R6", value="47kohm", package="0402", P1=AMC_DIAG, P2=V3V3)
+
+# ---------------------------------------------------------------------------
+# AMC3330 출력 -> ADC 입력 RC 필터 (차동 fc 약 800kHz, 디지털 필터 앞 안티에일리어싱)
+# 출력 공통모드 1.44V, 각 핀 0.44~2.44V 스윙 -> ADC 입력 범위(0~AVDD) 안
+# ---------------------------------------------------------------------------
+Resistor(name="R7", value="100ohm", package="0402", P1=AMC_OUTP, P2=ADC_CH0)
+Resistor(name="R8", value="100ohm", package="0402", P1=AMC_OUTN, P2=ADC_CH1)
+Capacitor(name="C10", value="1nF", package="0402", dielectric="C0G", P1=ADC_CH0, P2=ADC_CH1)
+Capacitor(name="C11", value="100pF", package="0402", dielectric="C0G", P1=ADC_CH0, P2=GND)
+Capacitor(name="C12", value="100pF", package="0402", dielectric="C0G", P1=ADC_CH1, P2=GND)
+
+# ---------------------------------------------------------------------------
+# MCP3561R 24bit ADC (TSSOP-20, 내부 2.4V 기준전압)
+# ---------------------------------------------------------------------------
+Component(
+    name="U2",
+    footprint=File("footprints/TSSOP-20_4.4x6.5mm_P0.65mm.kicad_mod"),
+    symbol=Symbol(
+        name="MCP3561R",
+        definition=[
+            ("AVDD", ["1"]),
+            ("AGND", ["2"]),
+            ("REFIN-", ["3"]),
+            ("REFIN+/OUT", ["4"]),
+            ("CH0", ["5"]),
+            ("CH1", ["6"]),
+            ("NC", ["7", "8", "9", "10", "11", "12"]),
+            ("~{CS}", ["13"]),
+            ("SCK", ["14"]),
+            ("SDI", ["15"]),
+            ("SDO", ["16"]),
+            ("~{IRQ}/MDAT", ["17"]),
+            ("MCLK", ["18"]),
+            ("DGND", ["19"]),
+            ("DVDD", ["20"]),
+        ],
+    ),
+    part=Part(mpn="MCP3561R-E/ST", manufacturer="Microchip"),
+    pins={
+        "AVDD": AVDD,
+        "AGND": GND,
+        "REFIN-": GND,
+        "REFIN+/OUT": VREF,
+        "CH0": ADC_CH0,
+        "CH1": ADC_CH1,
+        "NC": GND,
+        "~{CS}": SPI.CS,
+        "SCK": SPI.CLK,
+        "SDI": SPI.MOSI,
+        "SDO": SPI.MISO,
+        "~{IRQ}/MDAT": ADC_IRQ,
+        "MCLK": ADC_MCLK,
+        "DGND": GND,
+        "DVDD": V3V3,
+    },
+)
+
+# 아날로그 전원: 3V3 -> 페라이트 비드 -> AVDD
+FerriteBead(name="FB1", package="0603", value="600ohm", P1=V3V3, P2=AVDD)
+Capacitor(name="C13", value="10uF", package="0805", P1=AVDD, P2=GND)
+Capacitor(name="C14", value="100nF", package="0402", P1=AVDD, P2=GND)
+Capacitor(name="C15", value="10uF", package="0805", P1=V3V3, P2=GND)        # DVDD
+Capacitor(name="C16", value="100nF", package="0402", P1=V3V3, P2=GND)
+Capacitor(name="C17", value="100nF", package="0402", P1=VREF, P2=GND)        # 내부 기준전압 바이패스
+# IRQ: High-Z 모드 사용 시 풀업 필요 (데이터시트 3.4)
+Resistor(name="R9", value="100kohm", package="0402", P1=ADC_IRQ, P2=V3V3)
+# MCLK: 내부 오실레이터 사용 시 풀다운, 필요하면 Pi GPCLK0로 외부 클럭 공급 가능
+Resistor(name="R10", value="100kohm", package="0402", P1=ADC_MCLK, P2=GND)
+
+# ---------------------------------------------------------------------------
+# Raspberry Pi 40핀 헤더 (2x20 소켓, 보드를 HAT처럼 위에 꽂음)
+# ---------------------------------------------------------------------------
+_pi = {i: Net("PI_" + str(i)) for i in range(1, 41)}
+_pi[1] = V3V3
+_pi[17] = V3V3
+_pi[2] = V5
+_pi[4] = V5
+for g in [6, 9, 14, 20, 25, 30, 34, 39]:
+    _pi[g] = GND
+_pi[7] = ADC_MCLK      # GPIO4 / GPCLK0
+_pi[18] = AMC_DIAG     # GPIO24
+_pi[22] = ADC_IRQ      # GPIO25
+_pi[19] = SPI.MOSI     # GPIO10 / SPI0_MOSI
+_pi[21] = SPI.MISO     # GPIO9  / SPI0_MISO
+_pi[23] = SPI.CLK      # GPIO11 / SPI0_SCLK
+_pi[24] = SPI.CS       # GPIO8  / SPI0_CE0
+
+PinHeader(
+    name="J2",
+    pins=20,
+    rows=2,
+    mount="THT",
+    gender="Female",
+    **{"P" + str(i): _pi[i] for i in range(1, 41)}
+)
+
+Board(name="mains_meter", layers=2, layout_path="layout/mains_meter")
