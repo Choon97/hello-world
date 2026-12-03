@@ -1,0 +1,20 @@
+Designator,Qty,Value,Footprint,MPN,Manufacturer
+C1,1,4.7nF C0G,C_0603_1608Metric,,
+C2 C9,2,1uF,C_0603_1608Metric,,
+C3 C6 C8,3,1nF,C_0402_1005Metric,,
+C4 C5 C7 C14 C16 C17,6,100nF,C_0402_1005Metric,,
+C10,1,1nF C0G,C_0402_1005Metric,,
+C11 C12,2,100pF C0G,C_0402_1005Metric,,
+C13 C15,2,10uF,C_0805_2012Metric,,
+F1,1,37201000410,Fuse_Littelfuse_372_D8.50mm,37201000410,Littelfuse
+FB1,1,600 100MHz,R_0603_1608Metric,,
+J1,1,1715721,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",1715721,Phoenix Contact
+J2,1,2.54mm 20 x 2 THT Vertical Female,PinSocket_2x20_P2.54mm_Vertical,,
+R1 R2 R3 R4,4,1M 0.1% 200V,R_1206_3216Metric,,
+R5,1,10k 0.1%,R_0603_1608Metric,,
+R6,1,47k,R_0402_1005Metric,,
+R7 R8,2,100,R_0402_1005Metric,,
+R9 R10,2,100k,R_0402_1005Metric,,
+RV1,1,S07K275,RV_Disc_D7mm_W3.4mm_P5mm,S07K275,TDK EPCOS
+U1,1,AMC3330DWER,SOIC-16W_7.5x10.3mm_P1.27mm,AMC3330DWER,Texas Instruments
+U2,1,MCP3561R-E/ST,TSSOP-20_4.4x6.5mm_P0.65mm,MCP3561R-E/ST,Microchip
