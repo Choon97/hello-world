@@ -485,8 +485,8 @@
       (footprints
         (fp "*"))
       (pins
-        (pin (num "1") (name "L") (type "stereo"))
-        (pin (num "2") (name "N") (type "stereo"))
+        (pin (num "1") (name "N") (type "stereo"))
+        (pin (num "2") (name "L") (type "stereo"))
       )
     )
     (libpart (lib "lib") (part "1M 0.1% 200V")
@@ -705,7 +705,7 @@
     )
     (net (code "4") (name "AC_L_IN")
       (node (ref "F1") (pin "1") (pintype "stereo"))
-      (node (ref "J1") (pin "1") (pintype "stereo"))
+      (node (ref "J1") (pin "2") (pintype "stereo"))
     )
     (net (code "5") (name "AC_N")
       (node (ref "C1") (pin "2") (pintype "stereo"))
@@ -714,7 +714,7 @@
       (node (ref "C4") (pin "2") (pintype "stereo"))
       (node (ref "C5") (pin "2") (pintype "stereo"))
       (node (ref "C6") (pin "2") (pintype "stereo"))
-      (node (ref "J1") (pin "2") (pintype "stereo"))
+      (node (ref "J1") (pin "1") (pintype "stereo"))
       (node (ref "R5") (pin "2") (pintype "stereo"))
       (node (ref "RV1") (pin "2") (pintype "stereo"))
       (node (ref "U1") (pin "2") (pintype "stereo"))

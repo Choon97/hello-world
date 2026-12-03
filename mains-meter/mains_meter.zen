@@ -64,7 +64,7 @@ Component(
     name="J1",
     prefix="J",
     footprint=File("footprints/TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.kicad_mod"),
-    symbol=Symbol(name="AC_IN", definition=[("L", ["1"]), ("N", ["2"])]),
+    symbol=Symbol(name="AC_IN", definition=[("L", ["2"]), ("N", ["1"])]),  # L next to the fuse
     part=Part(mpn="1715721", manufacturer="Phoenix Contact"),
     pins={"L": AC_L_IN, "N": AC_N},
 )

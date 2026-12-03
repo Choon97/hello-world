@@ -67,14 +67,14 @@ place("C5", 30.3, 34.6, 90)   # 100nF HLDO_OUT
 place("R5", 35.6, 35.2, 90)
 place("C1", 37.8, 35.2, 90)
 # divider chain runs right -> left so R4 ends next to R5
-place("R4", 42.0, 40.5, 0)
-place("R3", 48.0, 40.5, 0)
-place("R2", 54.0, 40.5, 0)
+place("R4", 42.0, 40.5, 180)
+place("R3", 48.0, 40.5, 180)
+place("R2", 54.0, 40.5, 180)
 place("R1", 58.5, 46.0, 90)
 # mains entry: terminal block on bottom edge, fuse, MOV
 place("J1", 14.0, 49.0, 0)
 place("F1", 26.0, 49.5, 0)
-place("RV1", 44.5, 49.5, 0)
+place("RV1", 52.0, 51.5, 90)  # pin1 (L) low, pin2 (N) up and away from L
 
 # ---- LV side (above y = 23) ------------------------------------------------
 place("U2", 34.5, 12.2, 90)   # MCP3561R, CH0/CH1 face down toward the AMC
@@ -99,6 +99,45 @@ place("C16", 29.6, 10.0, 0)   # 100nF DVDD
 place("C15", 26.2, 10.0, 0)   # 10uF  DVDD
 place("R9", 39.6, 9.6, 0)     # IRQ pull-up
 place("R10", 39.6, 11.2, 0)   # MCLK pull-down
+
+# --------------------------------------------------------------------------
+# Pre-routed, locked mains traces (L on top, N on bottom) so the autorouter
+# cannot squeeze line and neutral together. Freerouting keeps locked tracks.
+# --------------------------------------------------------------------------
+def track(net, layer, pts, w=1.0):
+    n = b.FindNet(net)
+    for (x1, y1), (x2, y2) in zip(pts, pts[1:]):
+        t = pcbnew.PCB_TRACK(b)
+        t.SetStart(P(x1, y1))
+        t.SetEnd(P(x2, y2))
+        t.SetWidth(mm(w))
+        t.SetLayer(layer)
+        t.SetNet(n)
+        t.SetLocked(True)
+        b.Add(t)
+
+
+def via(net, x, y):
+    v = pcbnew.PCB_VIA(b)
+    v.SetPosition(P(x, y))
+    v.SetWidth(mm(1.0))
+    v.SetDrill(mm(0.5))
+    v.SetNet(b.FindNet(net))
+    v.SetLocked(True)
+    b.Add(v)
+
+
+jl = pad_xy("J1", "2")   # L (next to the fuse)
+jn = pad_xy("J1", "1")   # N
+f1, f2 = pad_xy("F1", "1"), pad_xy("F1", "2")
+rl, rn = pad_xy("RV1", "1"), pad_xy("RV1", "2")
+r1 = pad_xy("R1", "1")
+assert fp["J1"].Pads()[0].GetNetname() in ("AC_N", "AC_L_IN")
+track("AC_L_IN", pcbnew.F_Cu, [jl, f1])
+track("AC_L", pcbnew.F_Cu, [f2, (f2[0] + 2.0, rl[1]), rl, (56.0, rl[1]), (r1[0], r1[1] + 2.5), r1])
+# neutral on the bottom layer, up into the HGND pour under the AMC3330
+track("AC_N", pcbnew.B_Cu, [jn, (jn[0], 38.5), (20.0, 38.5)])
+track("AC_N", pcbnew.B_Cu, [rn, (41.5, rn[1]), (39.0, rn[1] - 2.5), (39.0, 38.5)])
 
 # --------------------------------------------------------------------------
 # Board outline (rounded rectangle) + isolation slot under the AMC3330

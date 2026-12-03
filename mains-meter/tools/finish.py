@@ -15,7 +15,7 @@ def pour(net, layer, x0, y0, x1, y1, name):
     z.SetZoneName(name)
     z.SetLocalClearance(mm(0.3))
     z.SetMinThickness(mm(0.25))
-    z.SetPadConnection(pcbnew.ZONE_CONNECTION_THERMAL)
+    z.SetPadConnection(pcbnew.ZONE_CONNECTION_FULL)
     o = z.Outline()
     o.NewOutline()
     for x, y in [(x0, y0), (x1, y0), (x1, y1), (x0, y1)]:
