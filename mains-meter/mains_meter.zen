@@ -62,6 +62,7 @@ SPI = Spi("ADC")
 # ---------------------------------------------------------------------------
 Component(
     name="J1",
+    prefix="J",
     footprint=File("footprints/TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.kicad_mod"),
     symbol=Symbol(name="AC_IN", definition=[("L", ["1"]), ("N", ["2"])]),
     part=Part(mpn="1715721", manufacturer="Phoenix Contact"),
@@ -70,6 +71,7 @@ Component(
 
 Component(
     name="F1",
+    prefix="F",
     footprint=File("footprints/Fuse_Littelfuse_372_D8.50mm.kicad_mod"),
     symbol=Symbol(name="Fuse", definition=[("1", ["1"]), ("2", ["2"])]),
     part=Part(mpn="37201000410", manufacturer="Littelfuse"),  # TR5 100mA 250VAC slow
@@ -78,6 +80,7 @@ Component(
 
 Component(
     name="RV1",
+    prefix="RV",
     footprint=File("footprints/RV_Disc_D7mm_W3.4mm_P5mm.kicad_mod"),
     symbol=Symbol(name="Varistor", definition=[("1", ["1"]), ("2", ["2"])]),
     part=Part(mpn="S07K275", manufacturer="TDK EPCOS"),  # 275VAC MOV

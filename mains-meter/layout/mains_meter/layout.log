@@ -1,5 +1,5 @@
 INFO: Creating new board file at /home/user/hello-world/mains-meter/layout/mains_meter/mains_meter.kicad_pcb
-INFO: Parsing JSON netlist from /tmp/.tmpthTpeX/netlist.json
+INFO: Parsing JSON netlist from /tmp/.tmpr7fmZk/netlist.json
 DEBUG: Found module C1 with layout_path: None
 DEBUG: Found module C10 with layout_path: None
 DEBUG: Found module C11 with layout_path: None
@@ -54,9 +54,9 @@ INFO: NEW FPV path=C6.C ref=C6 value=1nF fpid=stdlib_kicad-footprints_Capacitor_
 INFO: NEW FPV path=C7.C ref=C7 value=100nF fpid=stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric fields=["Capacitance=100nF", "Package=0402", "Prefix=C", "Type=capacitor"]
 INFO: NEW FPV path=C8.C ref=C8 value=1nF fpid=stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric fields=["Capacitance=1nF", "Package=0402", "Prefix=C", "Type=capacitor"]
 INFO: NEW FPV path=C9.C ref=C9 value=1uF fpid=stdlib_kicad-footprints_Capacitor_SMD:C_0603_1608Metric fields=["Capacitance=1uF", "Package=0603", "Prefix=C", "Type=capacitor"]
-INFO: NEW FPV path=F1 ref=U1 value="37201000410" fpid=workspace_footprints:Fuse_Littelfuse_372_D8.50mm fields=["Manufacturer=Littelfuse", "Mpn=37201000410", "Prefix=U"]
+INFO: NEW FPV path=F1 ref=F1 value="37201000410" fpid=workspace_footprints:Fuse_Littelfuse_372_D8.50mm fields=["Manufacturer=Littelfuse", "Mpn=37201000410", "Prefix=F"]
 INFO: NEW FPV path=FB1.FB ref=FB1 value="600 100MHz" fpid=stdlib_kicad-footprints_Resistor_SMD:R_0603_1608Metric fields=["Frequency=100MHz", "Impedance=600", "Package=0603", "Prefix=FB", "Type=ferrite_bead"]
-INFO: NEW FPV path=J1 ref=U2 value="1715721" fpid="workspace_footprints:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal" fields=["Manufacturer=Phoenix Contact", "Mpn=1715721", "Prefix=U"]
+INFO: NEW FPV path=J1 ref=J1 value="1715721" fpid="workspace_footprints:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal" fields=["Manufacturer=Phoenix Contact", "Mpn=1715721", "Prefix=J"]
 INFO: NEW FPV path=J2.PH ref=J2 value="2.54mm 20 x 2 THT Vertical Female" fpid=stdlib_kicad-footprints_Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical fields=["Connector Type=Pin Header", "Gender=Female", "Mount=THT", "Orientation=Vertical", "Package=PinSocket_2x20_P2.54mm_Vertical", "Pins=20", "Pitch=2.54mm", "Prefix=J", "Rows=2", "Type=connector"]
 INFO: NEW FPV path=R1.R ref=R1 value="1M 0.1% 200V" fpid=stdlib_kicad-footprints_Resistor_SMD:R_1206_3216Metric fields=["Package=1206", "Prefix=R", "Resistance=1M 0.1%", "Type=resistor", "Voltage=200V"]
 INFO: NEW FPV path=R10.R ref=R10 value=100k fpid=stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric fields=["Package=0402", "Prefix=R", "Resistance=100k", "Type=resistor"]
@@ -68,9 +68,9 @@ INFO: NEW FPV path=R6.R ref=R6 value=47k fpid=stdlib_kicad-footprints_Resistor_S
 INFO: NEW FPV path=R7.R ref=R7 value="100" fpid=stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric fields=["Package=0402", "Prefix=R", "Resistance=100", "Type=resistor"]
 INFO: NEW FPV path=R8.R ref=R8 value="100" fpid=stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric fields=["Package=0402", "Prefix=R", "Resistance=100", "Type=resistor"]
 INFO: NEW FPV path=R9.R ref=R9 value=100k fpid=stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric fields=["Package=0402", "Prefix=R", "Resistance=100k", "Type=resistor"]
-INFO: NEW FPV path=RV1 ref=U3 value=S07K275 fpid=workspace_footprints:RV_Disc_D7mm_W3.4mm_P5mm fields=["Manufacturer=TDK EPCOS", "Mpn=S07K275", "Prefix=U"]
-INFO: NEW FPV path=U1 ref=U4 value=AMC3330DWER fpid=workspace_footprints:SOIC-16W_7.5x10.3mm_P1.27mm fields=["Manufacturer=Texas Instruments", "Mpn=AMC3330DWER", "Prefix=U"]
-INFO: NEW FPV path=U2 ref=U5 value=MCP3561R-E/ST fpid=workspace_footprints:TSSOP-20_4.4x6.5mm_P0.65mm fields=["Manufacturer=Microchip", "Mpn=MCP3561R-E/ST", "Prefix=U"]
+INFO: NEW FPV path=RV1 ref=RV1 value=S07K275 fpid=workspace_footprints:RV_Disc_D7mm_W3.4mm_P5mm fields=["Manufacturer=TDK EPCOS", "Mpn=S07K275", "Prefix=RV"]
+INFO: NEW FPV path=U1 ref=U1 value=AMC3330DWER fpid=workspace_footprints:SOIC-16W_7.5x10.3mm_P1.27mm fields=["Manufacturer=Texas Instruments", "Mpn=AMC3330DWER", "Prefix=U"]
+INFO: NEW FPV path=U2 ref=U2 value=MCP3561R-E/ST fpid=workspace_footprints:TSSOP-20_4.4x6.5mm_P0.65mm fields=["Manufacturer=Microchip", "Mpn=MCP3561R-E/ST", "Prefix=U"]
 INFO: NEW FPC path=C1.C x=0 y=0 orient=0.0 layer=F.Cu
 INFO: NEW FPC path=C10.C x=0 y=0 orient=0.0 layer=F.Cu
 INFO: NEW FPC path=C11.C x=0 y=0 orient=0.0 layer=F.Cu
@@ -122,9 +122,9 @@ INFO: CHANGESET FP_ADD path=C6.C ref=C6 fpid=stdlib_kicad-footprints_Capacitor_S
 INFO: CHANGESET FP_ADD path=C7.C ref=C7 fpid=stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric value=100nF x=0 y=0 layer=F.Cu
 INFO: CHANGESET FP_ADD path=C8.C ref=C8 fpid=stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric value=1nF x=0 y=0 layer=F.Cu
 INFO: CHANGESET FP_ADD path=C9.C ref=C9 fpid=stdlib_kicad-footprints_Capacitor_SMD:C_0603_1608Metric value=1uF x=0 y=0 layer=F.Cu
-INFO: CHANGESET FP_ADD path=F1 ref=U1 fpid=workspace_footprints:Fuse_Littelfuse_372_D8.50mm value="37201000410" x=0 y=0 layer=F.Cu
+INFO: CHANGESET FP_ADD path=F1 ref=F1 fpid=workspace_footprints:Fuse_Littelfuse_372_D8.50mm value="37201000410" x=0 y=0 layer=F.Cu
 INFO: CHANGESET FP_ADD path=FB1.FB ref=FB1 fpid=stdlib_kicad-footprints_Resistor_SMD:R_0603_1608Metric value="600 100MHz" x=0 y=0 layer=F.Cu
-INFO: CHANGESET FP_ADD path=J1 ref=U2 fpid="workspace_footprints:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal" value="1715721" x=0 y=0 layer=F.Cu
+INFO: CHANGESET FP_ADD path=J1 ref=J1 fpid="workspace_footprints:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal" value="1715721" x=0 y=0 layer=F.Cu
 INFO: CHANGESET FP_ADD path=J2.PH ref=J2 fpid=stdlib_kicad-footprints_Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical value="2.54mm 20 x 2 THT Vertical Female" x=0 y=0 layer=F.Cu
 INFO: CHANGESET FP_ADD path=R1.R ref=R1 fpid=stdlib_kicad-footprints_Resistor_SMD:R_1206_3216Metric value="1M 0.1% 200V" x=0 y=0 layer=F.Cu
 INFO: CHANGESET FP_ADD path=R10.R ref=R10 fpid=stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric value=100k x=0 y=0 layer=F.Cu
@@ -136,9 +136,9 @@ INFO: CHANGESET FP_ADD path=R6.R ref=R6 fpid=stdlib_kicad-footprints_Resistor_SM
 INFO: CHANGESET FP_ADD path=R7.R ref=R7 fpid=stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric value="100" x=0 y=0 layer=F.Cu
 INFO: CHANGESET FP_ADD path=R8.R ref=R8 fpid=stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric value="100" x=0 y=0 layer=F.Cu
 INFO: CHANGESET FP_ADD path=R9.R ref=R9 fpid=stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric value=100k x=0 y=0 layer=F.Cu
-INFO: CHANGESET FP_ADD path=RV1 ref=U3 fpid=workspace_footprints:RV_Disc_D7mm_W3.4mm_P5mm value=S07K275 x=0 y=0 layer=F.Cu
-INFO: CHANGESET FP_ADD path=U1 ref=U4 fpid=workspace_footprints:SOIC-16W_7.5x10.3mm_P1.27mm value=AMC3330DWER x=0 y=0 layer=F.Cu
-INFO: CHANGESET FP_ADD path=U2 ref=U5 fpid=workspace_footprints:TSSOP-20_4.4x6.5mm_P0.65mm value=MCP3561R-E/ST x=0 y=0 layer=F.Cu
+INFO: CHANGESET FP_ADD path=RV1 ref=RV1 fpid=workspace_footprints:RV_Disc_D7mm_W3.4mm_P5mm value=S07K275 x=0 y=0 layer=F.Cu
+INFO: CHANGESET FP_ADD path=U1 ref=U1 fpid=workspace_footprints:SOIC-16W_7.5x10.3mm_P1.27mm value=AMC3330DWER x=0 y=0 layer=F.Cu
+INFO: CHANGESET FP_ADD path=U2 ref=U2 fpid=workspace_footprints:TSSOP-20_4.4x6.5mm_P0.65mm value=MCP3561R-E/ST x=0 y=0 layer=F.Cu
 INFO: Added footprint: C1.C
 INFO: Added footprint: C10.C
 INFO: Added footprint: C11.C
@@ -191,9 +191,9 @@ INFO: OPLOG FP_ADD path=C6.C ref=C6 fpid=stdlib_kicad-footprints_Capacitor_SMD:C
 INFO: OPLOG FP_ADD path=C7.C ref=C7 fpid=stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric value=100nF x=0 y=0 layer=F.Cu pads=2
 INFO: OPLOG FP_ADD path=C8.C ref=C8 fpid=stdlib_kicad-footprints_Capacitor_SMD:C_0402_1005Metric value=1nF x=0 y=0 layer=F.Cu pads=2
 INFO: OPLOG FP_ADD path=C9.C ref=C9 fpid=stdlib_kicad-footprints_Capacitor_SMD:C_0603_1608Metric value=1uF x=0 y=0 layer=F.Cu pads=2
-INFO: OPLOG FP_ADD path=F1 ref=U1 fpid=workspace_footprints:Fuse_Littelfuse_372_D8.50mm value="37201000410" x=0 y=0 layer=F.Cu pads=2
+INFO: OPLOG FP_ADD path=F1 ref=F1 fpid=workspace_footprints:Fuse_Littelfuse_372_D8.50mm value="37201000410" x=0 y=0 layer=F.Cu pads=2
 INFO: OPLOG FP_ADD path=FB1.FB ref=FB1 fpid=stdlib_kicad-footprints_Resistor_SMD:R_0603_1608Metric value="600 100MHz" x=0 y=0 layer=F.Cu pads=2
-INFO: OPLOG FP_ADD path=J1 ref=U2 fpid="workspace_footprints:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal" value="1715721" x=0 y=0 layer=F.Cu pads=2
+INFO: OPLOG FP_ADD path=J1 ref=J1 fpid="workspace_footprints:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal" value="1715721" x=0 y=0 layer=F.Cu pads=2
 INFO: OPLOG FP_ADD path=J2.PH ref=J2 fpid=stdlib_kicad-footprints_Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical value="2.54mm 20 x 2 THT Vertical Female" x=0 y=0 layer=F.Cu pads=40
 INFO: OPLOG FP_ADD path=R1.R ref=R1 fpid=stdlib_kicad-footprints_Resistor_SMD:R_1206_3216Metric value="1M 0.1% 200V" x=0 y=0 layer=F.Cu pads=2
 INFO: OPLOG FP_ADD path=R10.R ref=R10 fpid=stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric value=100k x=0 y=0 layer=F.Cu pads=2
@@ -205,9 +205,9 @@ INFO: OPLOG FP_ADD path=R6.R ref=R6 fpid=stdlib_kicad-footprints_Resistor_SMD:R_
 INFO: OPLOG FP_ADD path=R7.R ref=R7 fpid=stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric value="100" x=0 y=0 layer=F.Cu pads=2
 INFO: OPLOG FP_ADD path=R8.R ref=R8 fpid=stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric value="100" x=0 y=0 layer=F.Cu pads=2
 INFO: OPLOG FP_ADD path=R9.R ref=R9 fpid=stdlib_kicad-footprints_Resistor_SMD:R_0402_1005Metric value=100k x=0 y=0 layer=F.Cu pads=2
-INFO: OPLOG FP_ADD path=RV1 ref=U3 fpid=workspace_footprints:RV_Disc_D7mm_W3.4mm_P5mm value=S07K275 x=0 y=0 layer=F.Cu pads=2
-INFO: OPLOG FP_ADD path=U1 ref=U4 fpid=workspace_footprints:SOIC-16W_7.5x10.3mm_P1.27mm value=AMC3330DWER x=0 y=0 layer=F.Cu pads=16
-INFO: OPLOG FP_ADD path=U2 ref=U5 fpid=workspace_footprints:TSSOP-20_4.4x6.5mm_P0.65mm value=MCP3561R-E/ST x=0 y=0 layer=F.Cu pads=20
+INFO: OPLOG FP_ADD path=RV1 ref=RV1 fpid=workspace_footprints:RV_Disc_D7mm_W3.4mm_P5mm value=S07K275 x=0 y=0 layer=F.Cu pads=2
+INFO: OPLOG FP_ADD path=U1 ref=U1 fpid=workspace_footprints:SOIC-16W_7.5x10.3mm_P1.27mm value=AMC3330DWER x=0 y=0 layer=F.Cu pads=16
+INFO: OPLOG FP_ADD path=U2 ref=U2 fpid=workspace_footprints:TSSOP-20_4.4x6.5mm_P0.65mm value=MCP3561R-E/ST x=0 y=0 layer=F.Cu pads=20
 INFO: OPLOG NET_ADD name=AC_N
 INFO: OPLOG NET_ADD name=V_SENSE
 INFO: OPLOG NET_ADD name=ADC_CH0
@@ -289,14 +289,14 @@ INFO: OPLOG PLACE_FP path=R9.R x=173785000 y=118970000 w=1910000 h=990000
 INFO: OPLOG PLACE_FP path=RV1 x=162785000 y=116010000 w=7550000 h=3950000
 INFO: OPLOG PLACE_FP path=U1 x=151565000 y=119960000 w=11910000 h=10965000
 INFO: OPLOG PLACE_FP path=U2 x=151565000 y=101785000 w=8125000 h=7050000
-INFO: Sync completed in 0.660s
+INFO: Sync completed in 0.304s
 INFO: Lens sync complete: +34 -0 footprints
-INFO: Completed ImportNetlist in 0.661 seconds
+INFO: Completed ImportNetlist in 0.304 seconds
 INFO: --------------------------------------------------------------------------------
 INFO: Running step: FinalizeBoard
 INFO: --------------------------------------------------------------------------------
 INFO: Starting FinalizeBoard...
 INFO: Saved layout snapshot to /home/user/hello-world/mains-meter/layout/mains_meter/snapshot.layout.json
-INFO: Snapshot export took 0.012 seconds
+INFO: Snapshot export took 0.010 seconds
 INFO: Board saving took 0.010 seconds
-INFO: Completed FinalizeBoard in 0.027 seconds
+INFO: Completed FinalizeBoard in 0.023 seconds

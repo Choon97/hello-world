@@ -1,1 +1,5 @@
 .pcb/
+layout/**/*.dsn
+layout/**/*.ses
+layout/**/*-backups/
+layout/**/*.lck

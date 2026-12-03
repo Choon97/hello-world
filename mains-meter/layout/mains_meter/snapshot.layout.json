@@ -4470,7 +4470,7 @@
         "x": 165460000,
         "y": 126400000
       },
-      "reference": "U1",
+      "reference": "F1",
       "uuid": "a0b0bef3-4963-557c-8db3-6dd9722142f6",
       "value": "37201000410"
     },
@@ -4761,7 +4761,7 @@
         "x": 164060000,
         "y": 117335000
       },
-      "reference": "U3",
+      "reference": "RV1",
       "uuid": "54e4bad5-8a3c-5179-82d2-6dd140e58ca7",
       "value": "S07K275"
     },
@@ -5324,7 +5324,7 @@
         "x": 157520000,
         "y": 125500000
       },
-      "reference": "U4",
+      "reference": "U1",
       "uuid": "bb9170a7-68d4-539c-bed9-f036cbc8d7db",
       "value": "AMC3330DWER"
     },
@@ -5839,7 +5839,7 @@
         "x": 155815000,
         "y": 105310000
       },
-      "reference": "U5",
+      "reference": "U2",
       "uuid": "36c85f89-8191-5cff-96a2-01503cd7115a",
       "value": "MCP3561R-E/ST"
     },
@@ -6370,7 +6370,7 @@
         "x": 154630000,
         "y": 114570000
       },
-      "reference": "U2",
+      "reference": "J1",
       "uuid": "b41f0e40-6e2d-5762-aae6-ebde6de0375a",
       "value": "1715721"
     }

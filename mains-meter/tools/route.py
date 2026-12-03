@@ -1,0 +1,22 @@
+"""Autoroute with Freerouting: export Specctra DSN -> freerouting (headless) -> import SES.
+
+Usage: python3 tools/route.py <board.kicad_pcb> <freerouting.jar>
+"""
+import os
+import subprocess
+import sys
+import pcbnew
+
+path, jar = sys.argv[1], sys.argv[2]
+base = os.path.splitext(path)[0]
+b = pcbnew.LoadBoard(path)
+assert pcbnew.ExportSpecctraDSN(b, base + ".dsn"), "DSN export failed"
+subprocess.run(
+    ["java", "-jar", jar, "-de", base + ".dsn", "-do", base + ".ses",
+     "-mp", "30", "--gui.enabled=false"],
+    check=True,
+)
+b = pcbnew.LoadBoard(path)
+assert pcbnew.ImportSpecctraSES(b, base + ".ses"), "SES import failed"
+pcbnew.SaveBoard(path, b)
+print("routed:", len(b.GetTracks()), "track segments/vias")

@@ -1,0 +1,6 @@
+(version 1)
+# 220 VAC line to neutral: IPC-2221 B2 (external, uncoated, 301-500 V) = 2.5 mm.
+# The terminal block J1 is excluded (its pin spacing is covered by its own rating).
+(rule "Mains L-N clearance"
+  (constraint clearance (min 2.5mm))
+  (condition "(A.NetName == 'AC_L' || A.NetName == 'AC_L_IN' || A.NetName == 'DIV_1') && B.NetName == 'AC_N' && !A.memberOfFootprint('J1')"))
