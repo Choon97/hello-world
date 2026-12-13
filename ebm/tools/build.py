@@ -62,6 +62,15 @@ def net(name):
     return nets[name]
 
 
+# Single-sided only: with one copper layer, L and N must not cross in the 220 V part.
+# J1: N on the left screw, L on the right (silkscreen says which); L1: the two identical windings of
+# the common-mode choke swap roles (N on 1-2, L on 3-4), same in/out direction, so same function.
+NET_SWAP_1L = {
+    "J1": {"1": "AC_N", "2": "AC_L"},
+    "L1": {"1": "AC_N", "2": "N_HLK", "3": "L_F", "4": "L_HLK"},
+}
+ONE = os.environ.get("LAYERS") == "1"
+
 fp = {}
 for p in design["parts"]:
     f = load_fp(p["footprint"])
@@ -77,6 +86,8 @@ for p in design["parts"]:
     if p.get("dnp"):
         f.SetDNP(True)
     pinmap = {str(k): v for k, v in p["pins"].items()}
+    if ONE and p["ref"] in NET_SWAP_1L:
+        pinmap.update(NET_SWAP_1L[p["ref"]])
     for pad in f.Pads():
         v = pinmap.get(pad.GetNumber())
         name = v.get("net") if isinstance(v, dict) else v
@@ -143,7 +154,10 @@ for ref, x, y in [("R1B", 35.6, 63.66), ("R1A", 35.6, 76.02), ("R1D", 40.0, 63.6
     place(ref, x, y, 90)
 place("CX1", 54.7, 61.3, 180)              # L_F right, AC_N left
 place("RV1", 53.0, 69.2, 180)              # L_F right, AC_N left
-place("F1", 53.26, 84.0, 0)                 # AC_L -> L_F, next to J1
+if ONE:
+    place("F1", 58.34, 84.0, 180)          # AC_L (pin 1) right, straight above J1's L screw
+else:
+    place("F1", 53.26, 84.0, 0)             # AC_L -> L_F, next to J1
 place("L1", 46.9, 96.3 if BOARD == "A" else 96.0, 180)  # B: 0.3 mm up for its autoroute               # inputs on the right, outputs on the left towards PS1
 place("J1", 53.0, 94.5, 0)                 # wire entry from the bottom edge
 
@@ -185,11 +199,39 @@ else:
         "R9": (1, 43.6, 14.2, 270), "R7": (1, 46.8, 14.2, 270),
         "R3": (1, 46.9, 29.2, 180), "R4": (1, 46.9, 33.1, 180),
     }
+if BOARD == "A" and ONE:
+    # Single-sided: U3 sits on the bottom, so its left column reads DIN, DOUT, DRDY (top down) and its
+    # right column SCLK, CS. The SPI series resistors become bridges: R11/R12/R13 stand in Pi header
+    # order with their Pi-side pad up, and the U3-side traces run between the other resistors' legs;
+    # R9 (SCLK) and R10 (CS) lie above U3 and drop onto its right column.
+    BOARD_PLACE.update({
+        "R11": (1, 31.4, 14.4, 270),   # pin 1 SPI_MOSI up, pin 2 ADC_DIN down
+        "R12": (1, 34.5, 24.56, 90),   # pin 1 ADC_DOUT down, pin 2 SPI_MISO up
+        "R13": (1, 37.6, 24.56, 90),   # pin 1 ADC_DRDY down, pin 2 PI_GPIO25 up (under the 21/23 gap)
+        "R10": (1, 42.0, 14.6, 0),     # SPI_CE0 left, ADC_CS right
+        "R9": (1, 41.0, 17.8, 0),      # SPI_SCLK left, ADC_SCLK right, above U3 pin 1
+        "R14": (1, 60.75, 14.6, 270),   # ADC_CS up, +3V3 down (right of C6/C7)
+        "R15": (1, 17.4, 15.4, 0),     # moved left to make room for R11
+        "R16": (1, 18.4, 25.0, 0),
+        "C3": (None, 27.6, 19.6, 90),
+    })
+    place("D1", 4.3, 15.4, 270)        # stood up: +5V at the top, GND below
+if BOARD == "B" and ONE:
+    # Single-sided: R4 turned round so both ZMPT ends of the burden (R3.1, R4.2) sit on the right next to
+    # T1/J4. Otherwise the ZMPT_S1 track from R4's left end to T1 fences the C1/C2 GND pads in.
+    BOARD_PLACE["R4"] = (1, 34.2, 33.1, 0)
 for ref, (mode, x, y, rot) in BOARD_PLACE.items():
     if mode == 1:
         place(ref, x, y, rot)
     else:
         place_center(ref, x, y, rot)
+
+# Single-sided variant (LAYERS=1): copper on B.Cu only. SMD parts move to the bottom (copper) side;
+# through-hole parts stay on top. Top-side routes left by the router become wire jumpers (tools/jumpers.py).
+if ONE:
+    for f in fp.values():
+        if len(f.Pads()) and all(p.GetAttribute() == pcbnew.PAD_ATTRIB_SMD for p in f.Pads()):
+            f.Flip(f.GetPosition(), pcbnew.FLIP_DIRECTION_LEFT_RIGHT)
 
 # ---------------------------------------------------------------- outline, slots, holes, keep-outs
 def seg(x1, y1, x2, y2, layer=pcbnew.Edge_Cuts, w=0.1):
@@ -226,7 +268,7 @@ slot(4.0, 30.0, 48.2)                      # under HLK-20M05, between DC and AC 
 slot(51.5, 68.0, 48.0)                     # under ZMPT101B, between S and P pins
 
 
-def rule_area(pts, name, tracks=True, vias=True, pour=True):
+def rule_area(pts, name, tracks=True, vias=True, pour=True, layers=(pcbnew.F_Cu, pcbnew.B_Cu)):
     z = pcbnew.ZONE(b)
     z.SetIsRuleArea(True)
     z.SetDoNotAllowTracks(tracks)
@@ -235,8 +277,8 @@ def rule_area(pts, name, tracks=True, vias=True, pour=True):
     z.SetDoNotAllowPads(False)
     z.SetDoNotAllowFootprints(False)
     ls = pcbnew.LSET()
-    ls.AddLayer(pcbnew.F_Cu)
-    ls.AddLayer(pcbnew.B_Cu)
+    for layer in layers:
+        ls.AddLayer(layer)
     z.SetLayerSet(ls)
     z.SetZoneName(name)
     o = z.Outline()
@@ -277,6 +319,25 @@ for i, (x, y) in enumerate([(PI_X + 3.5, PI_Y + 3.5), (PI_X + 61.5, PI_Y + 3.5),
                             (PI_X + 3.5, PI_Y + 26.5), (PI_X + 61.5, PI_Y + 26.5)], 5):
     hole(f"H{i}", x, y, "MountingHole_2.7mm_M2.5")
 
+if ONE:
+    # top side carries no copper: router may use it only for jumpers, never in the 220 V part,
+    # and jumper holes/wires stay clear of part bodies (top courtyards) and bottom SMD parts
+    rule_area([(0, STRIP[0]), (W, STRIP[0]), (W, H), (0, H)], "NO_JUMPER_HV", layers=(pcbnew.F_Cu,))
+    for ref, f in fp.items():
+        f.BuildCourtyardCaches()
+        bottom = f.IsFlipped()
+        bb = f.GetCourtyard(pcbnew.B_CrtYd if bottom else pcbnew.F_CrtYd).BBox()
+        if bb.GetWidth() <= 0:
+            continue
+        x0, y0 = pcbnew.ToMM(bb.GetLeft()) - OX - 0.2, pcbnew.ToMM(bb.GetTop()) - OY - 0.2
+        x1, y1 = pcbnew.ToMM(bb.GetRight()) - OX + 0.2, pcbnew.ToMM(bb.GetBottom()) - OY + 0.2
+        if y0 >= STRIP[0]:
+            continue
+        pts = [(x0, y0), (x1, y0), (x1, y1), (x0, y1)]
+        # no jumper hole under a part body (an insulated jumper wire may still pass under a part)
+        rule_area(pts, "NO_JUMPER_HOLE_" + ref, tracks=False, pour=False,
+                  layers=(pcbnew.B_Cu if bottom else pcbnew.F_Cu,))
+
 # ---------------------------------------------------------------- silkscreen
 def silk_rect(x0, y0, x1, y1, layer=pcbnew.F_SilkS):
     for a, c in [((x0, y0), (x1, y0)), ((x1, y0), (x1, y1)), ((x1, y1), (x0, y1)), ((x0, y1), (x0, y0))]:
@@ -296,7 +357,11 @@ def silk_text(txt, x, y, size=1.5, layer=pcbnew.F_SilkS):
 seg(0.8, STRIP[1] + 0.4, W - 0.8, STRIP[1] + 0.4, layer=pcbnew.F_SilkS, w=0.3)
 silk_text("DANGER 220V AC", 21.0, 95.6, 1.6)
 silk_text("HV", 51.0, 75.0, 2.5)
-silk_text(f"EBM-{BOARD}", 9.0, 98.2, 1.4)
+silk_text(f"EBM-{BOARD}" + ("-1L" if ONE else ""), 9.0, 98.2, 1.4)
+if ONE:  # J1 screws: which wire goes where
+    jn, jl = pad_xy("J1", "1"), pad_xy("J1", "2")
+    silk_text("N", jn[0], jn[1] - 3.6, 1.5)
+    silk_text("L", jl[0], jl[1] - 3.6, 1.5)
 silk_rect(PI_X, PI_Y, PI_X + 65, PI_Y + 30, layer=pcbnew.F_Fab)
 silk_text("Pi Zero 2 W", PI_X + 32.5, PI_Y + 33.0, 1.0, layer=pcbnew.F_Fab)
 
@@ -316,10 +381,11 @@ def nc(name, width, clr, via_d=0.8, via_drill=0.4):
 
 HV_PWR = ["AC_L", "AC_N", "L_F", "L_HLK", "N_HLK"]
 HV_SIG = ["RN_M1", "RN_M2", "RL_M1", "RL_M2", "ZMPT_P1", "ZMPT_P2"]
+JV = (1.6, 0.8)  # single-sided: every "via" is a jumper-wire hole
 nc("HV_PWR", 1.0, 2.5, 1.6, 0.8)
-nc("HV_SIG", 0.5, 2.5, 1.2, 0.6)
-nc("PWR", 1.5, 0.2, 1.0, 0.5)
-nc("P3V3", 0.4, 0.2)  # 0.4 mm still fits between 2.54 mm header pads
+nc("HV_SIG", 0.5, 2.5, *(JV if ONE else (1.2, 0.6)))
+nc("PWR", 1.0 if ONE else 1.5, 0.2, *(JV if ONE else (1.0, 0.5)))  # 1.0 mm: > 2 A on 1 oz
+nc("P3V3", 0.4, 0.2, *(JV if ONE else (0.8, 0.4)))  # 0.4 mm still fits between 2.54 mm header pads
 ns.ClearNetclassPatternAssignments()
 for n in HV_PWR:
     ns.SetNetclassPatternAssignment(n, "HV_PWR")
@@ -332,11 +398,27 @@ for n in ["+3V3", "+3V3A", "+5V_LDO", "+3V3_PI"]:
 d = ns.GetDefaultNetclass()
 d.SetTrackWidth(mm(0.25))
 d.SetClearance(mm(0.2))
-d.SetViaDiameter(mm(0.6))
-d.SetViaDrill(mm(0.3))
+d.SetViaDiameter(mm(JV[0] if ONE else 0.6))
+d.SetViaDrill(mm(JV[1] if ONE else 0.3))
 ns.RecomputeEffectiveNetclasses()
 b.SynchronizeNetsAndNetClasses(True)
 
 os.makedirs(os.path.dirname(os.path.abspath(OUT)), exist_ok=True)
 pcbnew.SaveBoard(OUT, b)
+
+if ONE:
+    # The Pi joins its own GND pins, its two 5 V pins and its two 3V3 pins. Tell KiCad (footprint
+    # jumper pad groups) so that one connection per group is enough on the single copper layer.
+    by_net = {}
+    for pad in fp["J2"].Pads():
+        if pad.GetNetname():
+            by_net.setdefault(pad.GetNetname(), []).append(pad.GetNumber())
+    grp = " ".join("(" + " ".join(f'"{n}"' for n in sorted(v, key=int)) + ")" for v in by_net.values() if len(v) > 1)
+    txt = open(OUT).read()
+    i = txt.rfind("(footprint ", 0, txt.index('(property "Reference" "J2"'))
+    key = "(duplicate_pad_numbers_are_jumpers no)"
+    j = txt.index(key, i)
+    txt = txt[:j] + key + f"\n\t\t(jumper_pad_groups {grp})" + txt[j + len(key):]
+    open(OUT, "w").write(txt)
+    print("J2 pins joined on the Pi:", grp)
 print("saved", OUT, len(fp), "parts")

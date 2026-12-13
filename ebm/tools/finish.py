@@ -6,6 +6,7 @@ No copper pour in the 220 V area.
 
 Usage: python3 tools/finish.py <A|B> board.kicad_pcb
 """
+import os
 import sys
 
 import pcbnew
@@ -36,10 +37,12 @@ def pour(net, layer, pts, name, prio=0):
     b.Add(z)
 
 
+ONE = os.environ.get("LAYERS") == "1"   # single-sided: copper on B.Cu only
 lv = [(0, 0), (W, 0), (W, STRIP_TOP), (0, STRIP_TOP)]
-for layer, tag in ((pcbnew.F_Cu, "TOP"), (pcbnew.B_Cu, "BOT")):
+AGND_LAYER = pcbnew.B_Cu if ONE else pcbnew.F_Cu
+for layer, tag in ((pcbnew.B_Cu, "BOT"),) if ONE else ((pcbnew.F_Cu, "TOP"), (pcbnew.B_Cu, "BOT")):
     pour("GND", layer, lv, "GND_" + tag)
-    if BOARD == "A" and layer == pcbnew.F_Cu:  # AGND island on top; bottom stays GND under it
+    if BOARD == "A" and layer == AGND_LAYER:  # AGND island (2-layer: on top, bottom stays GND under it)
         agnd = [(17.5, 26.7), (47.6, 26.7), (47.6, 25.9), (50.8, 25.9), (50.8, 26.7), (60.9, 26.7), (60.9, 36.1), (33.0, 36.1), (33.0, 33.35), (17.5, 33.35)]
         pour("AGND", layer, agnd, "AGND_" + tag, prio=1)
 

@@ -14,6 +14,9 @@ FREEROUTING_JAR=/path/freerouting-2.1.0.jar bash tools/run.sh A
 # 거버/드릴/좌표/BOM/3D 이미지
 bash tools/fab.sh A
 bash tools/fab.sh B
+# 단면(1층) 버전: 앞에 LAYERS=1 → out/EBM_X_1L, routes/EBM_X_1L.ses, fab/EBM_X_1L
+LAYERS=1 REUSE_SES=1 bash tools/run.sh A
+LAYERS=1 bash tools/fab.sh A
 ```
 
 | 파일 | 역할 |
@@ -27,6 +30,9 @@ bash tools/fab.sh B
 | `tools/fab.sh` | 제조 파일 출력 → `fab/EBM_X/` |
 | `tools/view.py` | 배치 미리보기 PNG |
 | `tools/hvcheck.py` | 220 V ↔ 저전압, L ↔ N 구리 간격 독립 검사 |
+| `tools/jumperlib.py` | 단면: 점퍼선 풋프린트(W1, W2…) 생성 |
+| `tools/jumpers.py` | 단면: 라우터가 윗면에 낸 배선이 있으면 점퍼선으로 바꿈 |
+| `tools/autojump.py` | 단면: 남은 미연결을 가장 짧은 점퍼선으로 연결 |
 
 ## 배치 (70 × 100 mm, 2층)
 
@@ -59,3 +65,28 @@ L ↔ N 최소 2.5 mm (J1 단자 자체 핀 간격 2.48 mm 제외). 남은 경�
 - **L1 위치**: B는 자동 배선을 위해 A보다 0.3 mm 위에 있습니다 (나머지 배치는 A·B 동일).
 - **A의 수동 보완 배선** (`tools/fixups.py`): U3 DVDD→C7, PS1 +Vo→C1, NT1 GND→U3 4번 핀.
 - BOM(`fab/*/EBM_X-bom.csv`)의 Footprint 열은 패키지 원래 이름입니다 (위 대체 사항 참고).
+
+## 단면(1층) 버전 — `fab/EBM_A_1L/`, `fab/EBM_B_1L/`
+
+2층 버전과 회로(넷)는 같고, 구리는 **아랫면 한 층**뿐입니다.
+
+| | A_1L | B_1L |
+|---|---|---|
+| KiCad DRC | 오류 0 / 미연결 0 | 오류 0 / 미연결 0 |
+| 점퍼선 | 3개: W1 GND 3.2 mm, W2 GND 4.8 mm, W3 GND 8.8 mm | 2개: W1 +5V 7.3 mm, W2 GND 3.0 mm |
+| 220 V ↔ 저전압 / L ↔ N 최소 간격 | 6.9 mm / 2.5 mm | 6.9 mm / 2.7 mm |
+
+- **부품 면**: 스루홀 부품은 윗면, **SMD 부품(U3 ADS1220, 1206 커패시터)은 아랫면(구리 면)**에 납땜합니다.
+- **점퍼선 W1, W2…**: 윗면에 꽂는 피복 전선(AWG24)입니다. 실크에 선 경로와 번호가 있고 BOM에 길이가 있습니다.
+- **GND**: 배선이 아니라 동박 채우기로 연결합니다. Pi 헤더의 GND 핀끼리는 Pi 기판 안에서 이어지지만,
+  이 보드의 GND는 Pi 없이도 한 덩어리로 이어지도록 점퍼를 넣었습니다 (일부 Pi GND 핀 주변 동박만 Pi 쪽 GND에 기댑니다).
+- **2층과 다른 배치/연결** (단면에서 배선이 엇갈리지 않게):
+  - J1: 1번 = N(왼쪽 나사), 2번 = L(오른쪽 나사). 실크에 N/L 표시. F1 180° 회전.
+  - L1(공통모드 초크): 두 권선의 역할을 바꿈 (대칭 부품이라 동작은 같음).
+  - A: SPI 직렬 저항 R11·R12·R13을 세로로 세워 다른 신호가 그 다리 사이 아래로 지나가게 함
+    (저항이 다리 역할). R9·R10·R14·R15·R16·C3 위치 이동, D1 세로 배치.
+  - B: R4 방향 반전, J3 1번(+5 V)은 점퍼 W1로 연결.
+  - 저전압 전원 배선 폭 1.0 mm (2층은 1.5 mm).
+- **거버**: B_Cu, B_Mask, B_Paste, F/B_Silkscreen, Edge_Cuts, 드릴. 주문할 때 **층수 1**로 선택합니다.
+  단면 기판은 구멍 안쪽 도금이 없어 부품 다리는 아랫면에서만 납땜됩니다.
+- 자동 배선은 Freerouting 결과가 매번 조금 달라서, 점퍼가 가장 적게 나온 결과를 `routes/EBM_X_1L.ses`로 저장했습니다.
