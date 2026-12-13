@@ -25,7 +25,7 @@ def pour(net, layer, pts, name, prio=0):
     z.SetAssignedPriority(prio)
     z.SetLocalClearance(mm(0.3))
     z.SetMinThickness(mm(0.25))
-    z.SetPadConnection(pcbnew.ZONE_CONNECTION_THERMAL)
+    z.SetPadConnection(pcbnew.ZONE_CONNECTION_FULL)
     z.SetThermalReliefGap(mm(0.4))
     z.SetThermalReliefSpokeWidth(mm(0.5))
     o = z.Outline()
@@ -39,7 +39,7 @@ lv = [(0, 0), (W, 0), (W, STRIP_TOP), (0, STRIP_TOP)]
 for layer, tag in ((pcbnew.F_Cu, "TOP"), (pcbnew.B_Cu, "BOT")):
     pour("GND", layer, lv, "GND_" + tag)
     if BOARD == "A":
-        agnd = [(17.5, 26.7), (60.9, 26.7), (60.9, 36.1), (33.0, 36.1), (33.0, 33.35), (17.5, 33.35)]
+        agnd = [(17.5, 26.7), (47.6, 26.7), (47.6, 25.9), (50.8, 25.9), (50.8, 26.7), (60.9, 26.7), (60.9, 36.1), (33.0, 36.1), (33.0, 33.35), (17.5, 33.35)]
         pour("AGND", layer, agnd, "AGND_" + tag, prio=1)
 
 pcbnew.ZONE_FILLER(b).Fill(b.Zones())

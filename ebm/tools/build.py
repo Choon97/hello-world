@@ -287,7 +287,8 @@ def silk_text(txt, x, y, size=1.5, layer=pcbnew.F_SilkS):
 
 
 seg(0.8, STRIP[1] + 0.4, W - 0.8, STRIP[1] + 0.4, layer=pcbnew.F_SilkS, w=0.3)
-silk_text("⚠ 220V", 60.0, 98.2, 1.6)
+silk_text("DANGER 220V AC", 21.0, 95.6, 1.6)
+silk_text("HV", 51.0, 75.0, 2.5)
 silk_text(f"EBM-{BOARD}", 9.0, 98.2, 1.4)
 silk_rect(PI_X, PI_Y, PI_X + 65, PI_Y + 30, layer=pcbnew.F_Fab)
 silk_text("Pi Zero 2 W", PI_X + 32.5, PI_Y + 33.0, 1.0, layer=pcbnew.F_Fab)
