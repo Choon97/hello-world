@@ -1,0 +1,1931 @@
+{
+ "config": "A",
+ "parts": [
+  {
+   "ref": "J1",
+   "value": "AC IN",
+   "description": "AC 입력 단자대 2P 5.08 mm",
+   "mpn": "282837-2 (TE)",
+   "devicemart": "10538696",
+   "footprint": "TerminalBlock:TerminalBlock_bornier-2_P5.08mm",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "구매품 도면으로 핀 간격·외형 확인",
+   "group": "① AC 입력·보호 (220 V)",
+   "pins": {
+    "1": {
+     "name": "L",
+     "net": "AC_L"
+    },
+    "2": {
+     "name": "N",
+     "net": "AC_N"
+    }
+   }
+  },
+  {
+   "ref": "F1",
+   "value": "T2A",
+   "description": "퓨즈 2 A 250 VAC 지연형 TR5",
+   "mpn": "37212000411 (Littelfuse 372)",
+   "devicemart": "16208611",
+   "footprint": "Fuse:Fuse_Littelfuse_372_D8.50mm",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "HLK-20M05 데이터시트 권장 2A/250Vac 지연형",
+   "group": "① AC 입력·보호 (220 V)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "AC_L"
+    },
+    "2": {
+     "name": "2",
+     "net": "L_F"
+    }
+   }
+  },
+  {
+   "ref": "RV1",
+   "value": "10D561K",
+   "description": "바리스터 560 V Ø10",
+   "mpn": "MOV-10D561K",
+   "devicemart": "15989491",
+   "footprint": "Varistor:RV_Disc_D12mm_W4.2mm_P7.5mm",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "",
+   "group": "① AC 입력·보호 (220 V)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "L_F"
+    },
+    "2": {
+     "name": "2",
+     "net": "AC_N"
+    }
+   }
+  },
+  {
+   "ref": "CX1",
+   "value": "220nF X2",
+   "description": "X2 커패시터 0.22 µF 275 VAC",
+   "mpn": "890324023028CS (Würth)",
+   "devicemart": "7510940",
+   "footprint": "Capacitor_THT:C_Rect_L13.0mm_W8.0mm_P10.00mm_FKS3_FKP3",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "EMC용 (HLK 데이터시트 권장)",
+   "group": "① AC 입력·보호 (220 V)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "L_F"
+    },
+    "2": {
+     "name": "2",
+     "net": "AC_N"
+    }
+   }
+  },
+  {
+   "ref": "L1",
+   "value": "10mH CMC",
+   "description": "공통모드 초크 10 mH",
+   "mpn": "UU10.5Y-10mH",
+   "devicemart": "16133607",
+   "footprint": "EBM:CMC_UU10.5",
+   "custom_footprint": true,
+   "dnp": false,
+   "note": "커스텀 풋프린트: 구매품 데이터시트의 핀 배치로 작성. 1-2 / 3-4가 각 권선, 점(•) 방향 동일하게",
+   "group": "① AC 입력·보호 (220 V)",
+   "pins": {
+    "1": {
+     "name": "A1",
+     "net": "L_F"
+    },
+    "2": {
+     "name": "A2",
+     "net": "L_HLK"
+    },
+    "3": {
+     "name": "B1",
+     "net": "AC_N"
+    },
+    "4": {
+     "name": "B2",
+     "net": "N_HLK"
+    }
+   }
+  },
+  {
+   "ref": "PS1",
+   "value": "HLK-20M05",
+   "description": "AC-DC 모듈 5 V 4 A 20 W",
+   "mpn": "HLK-20M05 (Hi-Link)",
+   "devicemart": "15333457",
+   "footprint": "EBM:HLK-20M05",
+   "custom_footprint": true,
+   "dnp": false,
+   "note": "커스텀 풋프린트: 본체 56×32×22.5 mm, 핀 위치는 데이터시트 외형도로 작성",
+   "group": "① AC 입력·보호 (220 V)",
+   "pins": {
+    "1": {
+     "name": "AC",
+     "net": "L_HLK"
+    },
+    "2": {
+     "name": "AC",
+     "net": "N_HLK"
+    },
+    "3": {
+     "name": "-Vo",
+     "net": "GND"
+    },
+    "4": {
+     "name": "+Vo",
+     "net": "+5V_RAW"
+    }
+   }
+  },
+  {
+   "ref": "T1",
+   "value": "ZMPT101B",
+   "description": "전류형 전압변압기 2 mA:2 mA",
+   "mpn": "ZMPT101B",
+   "devicemart": "15037503",
+   "footprint": "EBM:ZMPT101B",
+   "custom_footprint": true,
+   "dnp": false,
+   "note": "커스텀 풋프린트: 본체 19.2×16.7 mm, 핀 Ø0.8 (구멍 1.1 mm), 1차(P)–2차(S) 열 간격 10.0 mm, P1*–P2 행 간격 12.7 mm. P1*와 S2가 같은 행, P2와 S1*가 같은 행",
+   "group": "② ZMPT 1차 전류제한 (220 V)",
+   "pins": {
+    "1": {
+     "name": "P1*",
+     "net": "ZMPT_P1"
+    },
+    "2": {
+     "name": "P2",
+     "net": "ZMPT_P2"
+    },
+    "3": {
+     "name": "S1*",
+     "net": "ZMPT_S1"
+    },
+    "4": {
+     "name": "S2",
+     "net": "ZMPT_S2"
+    }
+   }
+  },
+  {
+   "ref": "R1A",
+   "value": "56k 0.1%",
+   "description": "저항 56 kΩ 1/4 W B급(±0.1 %) 금속피막",
+   "mpn": "MFR0623BACV5602 (Viking)",
+   "devicemart": "39029",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "2s2p 구성 (다리당 4개). 개당 약 0.054 W",
+   "group": "② ZMPT 1차 전류제한 (220 V)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "AC_N"
+    },
+    "2": {
+     "name": "2",
+     "net": "RN_M1"
+    }
+   }
+  },
+  {
+   "ref": "R1B",
+   "value": "56k 0.1%",
+   "description": "저항 56 kΩ 1/4 W B급(±0.1 %) 금속피막",
+   "mpn": "MFR0623BACV5602 (Viking)",
+   "devicemart": "39029",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "2s2p 구성 (다리당 4개). 개당 약 0.054 W",
+   "group": "② ZMPT 1차 전류제한 (220 V)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "RN_M1"
+    },
+    "2": {
+     "name": "2",
+     "net": "ZMPT_P1"
+    }
+   }
+  },
+  {
+   "ref": "R1C",
+   "value": "56k 0.1%",
+   "description": "저항 56 kΩ 1/4 W B급(±0.1 %) 금속피막",
+   "mpn": "MFR0623BACV5602 (Viking)",
+   "devicemart": "39029",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "2s2p 구성 (다리당 4개). 개당 약 0.054 W",
+   "group": "② ZMPT 1차 전류제한 (220 V)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "AC_N"
+    },
+    "2": {
+     "name": "2",
+     "net": "RN_M2"
+    }
+   }
+  },
+  {
+   "ref": "R1D",
+   "value": "56k 0.1%",
+   "description": "저항 56 kΩ 1/4 W B급(±0.1 %) 금속피막",
+   "mpn": "MFR0623BACV5602 (Viking)",
+   "devicemart": "39029",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "2s2p 구성 (다리당 4개). 개당 약 0.054 W",
+   "group": "② ZMPT 1차 전류제한 (220 V)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "RN_M2"
+    },
+    "2": {
+     "name": "2",
+     "net": "ZMPT_P1"
+    }
+   }
+  },
+  {
+   "ref": "R2A",
+   "value": "56k 0.1%",
+   "description": "저항 56 kΩ 1/4 W B급(±0.1 %) 금속피막",
+   "mpn": "MFR0623BACV5602 (Viking)",
+   "devicemart": "39029",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "2s2p 구성 (다리당 4개). 개당 약 0.054 W",
+   "group": "② ZMPT 1차 전류제한 (220 V)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "L_F"
+    },
+    "2": {
+     "name": "2",
+     "net": "RL_M1"
+    }
+   }
+  },
+  {
+   "ref": "R2B",
+   "value": "56k 0.1%",
+   "description": "저항 56 kΩ 1/4 W B급(±0.1 %) 금속피막",
+   "mpn": "MFR0623BACV5602 (Viking)",
+   "devicemart": "39029",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "2s2p 구성 (다리당 4개). 개당 약 0.054 W",
+   "group": "② ZMPT 1차 전류제한 (220 V)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "RL_M1"
+    },
+    "2": {
+     "name": "2",
+     "net": "ZMPT_P2"
+    }
+   }
+  },
+  {
+   "ref": "R2C",
+   "value": "56k 0.1%",
+   "description": "저항 56 kΩ 1/4 W B급(±0.1 %) 금속피막",
+   "mpn": "MFR0623BACV5602 (Viking)",
+   "devicemart": "39029",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "2s2p 구성 (다리당 4개). 개당 약 0.054 W",
+   "group": "② ZMPT 1차 전류제한 (220 V)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "L_F"
+    },
+    "2": {
+     "name": "2",
+     "net": "RL_M2"
+    }
+   }
+  },
+  {
+   "ref": "R2D",
+   "value": "56k 0.1%",
+   "description": "저항 56 kΩ 1/4 W B급(±0.1 %) 금속피막",
+   "mpn": "MFR0623BACV5602 (Viking)",
+   "devicemart": "39029",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "2s2p 구성 (다리당 4개). 개당 약 0.054 W",
+   "group": "② ZMPT 1차 전류제한 (220 V)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "RL_M2"
+    },
+    "2": {
+     "name": "2",
+     "net": "ZMPT_P2"
+    }
+   }
+  },
+  {
+   "ref": "C1",
+   "value": "220uF 16V",
+   "description": "전해 220 µF 16 V 저ESR",
+   "mpn": "EEU-FR1C221 (Panasonic)",
+   "devicemart": "16139756",
+   "footprint": "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "HLK 출력 바로 옆",
+   "group": "③ 5 V 출력·Pi 보호",
+   "pins": {
+    "1": {
+     "name": "+",
+     "net": "+5V_RAW"
+    },
+    "2": {
+     "name": "-",
+     "net": "GND"
+    }
+   }
+  },
+  {
+   "ref": "C2",
+   "value": "10uF",
+   "description": "MLCC 10 µF 25 V X7R 1206",
+   "mpn": "CL31B106KAHNFNE (Samsung)",
+   "devicemart": "15972909",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "",
+   "group": "③ 5 V 출력·Pi 보호",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "+5V_RAW"
+    },
+    "2": {
+     "name": "2",
+     "net": "GND"
+    }
+   }
+  },
+  {
+   "ref": "F2",
+   "value": "RXEF250",
+   "description": "PTC 리셋퓨즈 2.5 A 유지",
+   "mpn": "RXEF250 (Littelfuse)",
+   "devicemart": "16074196",
+   "footprint": "EBM:PTC_Radial_P5.10mm",
+   "custom_footprint": true,
+   "dnp": false,
+   "note": "커스텀(또는 동일 리드간격 라이브러리): 리드간격 5.1 mm, 본체 약 7.4×3 mm",
+   "group": "③ 5 V 출력·Pi 보호",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "+5V_RAW"
+    },
+    "2": {
+     "name": "2",
+     "net": "+5V"
+    }
+   }
+  },
+  {
+   "ref": "D1",
+   "value": "P6KE6.8A",
+   "description": "TVS 단방향 6.8 V",
+   "mpn": "P6KE6.8A",
+   "devicemart": "15983878",
+   "footprint": "Diode_THT:D_DO-15_P12.70mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "띠(캐소드) = +5V",
+   "group": "③ 5 V 출력·Pi 보호",
+   "pins": {
+    "1": {
+     "name": "K",
+     "net": "+5V"
+    },
+    "2": {
+     "name": "A",
+     "net": "GND"
+    }
+   }
+  },
+  {
+   "ref": "J2",
+   "value": "Pi 40P",
+   "description": "2×20 암 소켓 2.54 mm (높이 8.5 mm)",
+   "mpn": "2×20 핀소켓",
+   "devicemart": "-",
+   "footprint": "Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "Pi Zero 2 W를 위에 꽂음. Pi 쪽에는 2×20 수 헤더를 아래로 납땜",
+   "group": "⑥ Raspberry Pi · 커넥터",
+   "pins": {
+    "1": {
+     "name": "3V3",
+     "net": null
+    },
+    "2": {
+     "name": "5V",
+     "net": "+5V"
+    },
+    "3": {
+     "name": "",
+     "net": null
+    },
+    "4": {
+     "name": "5V",
+     "net": "+5V"
+    },
+    "5": {
+     "name": "",
+     "net": null
+    },
+    "6": {
+     "name": "GND",
+     "net": "GND"
+    },
+    "7": {
+     "name": "",
+     "net": null
+    },
+    "8": {
+     "name": "GPIO14_TXD",
+     "net": "PI_TXD"
+    },
+    "9": {
+     "name": "GND",
+     "net": "GND"
+    },
+    "10": {
+     "name": "GPIO15_RXD",
+     "net": "PI_RXD"
+    },
+    "11": {
+     "name": "",
+     "net": null
+    },
+    "12": {
+     "name": "",
+     "net": null
+    },
+    "13": {
+     "name": "",
+     "net": null
+    },
+    "14": {
+     "name": "GND",
+     "net": "GND"
+    },
+    "15": {
+     "name": "",
+     "net": null
+    },
+    "16": {
+     "name": "",
+     "net": null
+    },
+    "17": {
+     "name": "3V3",
+     "net": null
+    },
+    "18": {
+     "name": "GPIO24",
+     "net": null
+    },
+    "19": {
+     "name": "GPIO10_MOSI",
+     "net": "SPI_MOSI"
+    },
+    "20": {
+     "name": "GND",
+     "net": "GND"
+    },
+    "21": {
+     "name": "GPIO9_MISO",
+     "net": "SPI_MISO"
+    },
+    "22": {
+     "name": "GPIO25",
+     "net": "PI_GPIO25"
+    },
+    "23": {
+     "name": "GPIO11_SCLK",
+     "net": "SPI_SCLK"
+    },
+    "24": {
+     "name": "GPIO8_CE0",
+     "net": "SPI_CE0"
+    },
+    "25": {
+     "name": "GND",
+     "net": "GND"
+    },
+    "26": {
+     "name": "",
+     "net": null
+    },
+    "27": {
+     "name": "",
+     "net": null
+    },
+    "28": {
+     "name": "",
+     "net": null
+    },
+    "29": {
+     "name": "",
+     "net": null
+    },
+    "30": {
+     "name": "GND",
+     "net": "GND"
+    },
+    "31": {
+     "name": "",
+     "net": null
+    },
+    "32": {
+     "name": "",
+     "net": null
+    },
+    "33": {
+     "name": "",
+     "net": null
+    },
+    "34": {
+     "name": "GND",
+     "net": "GND"
+    },
+    "35": {
+     "name": "",
+     "net": null
+    },
+    "36": {
+     "name": "",
+     "net": null
+    },
+    "37": {
+     "name": "",
+     "net": null
+    },
+    "38": {
+     "name": "",
+     "net": null
+    },
+    "39": {
+     "name": "GND",
+     "net": "GND"
+    },
+    "40": {
+     "name": "",
+     "net": null
+    }
+   }
+  },
+  {
+   "ref": "J5",
+   "value": "LTE",
+   "description": "1×4 핀헤더 (LTE 모뎀 UART, 선택)",
+   "mpn": "1×40 핀헤더에서 절단",
+   "devicemart": "-",
+   "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+   "custom_footprint": false,
+   "dnp": true,
+   "note": "선택 (DNP 가능). 모뎀 TX↔Pi RX 교차 연결은 케이블에서",
+   "group": "⑥ Raspberry Pi · 커넥터",
+   "pins": {
+    "1": {
+     "name": "5V",
+     "net": "+5V"
+    },
+    "2": {
+     "name": "GND",
+     "net": "GND"
+    },
+    "3": {
+     "name": "TXD",
+     "net": "PI_TXD"
+    },
+    "4": {
+     "name": "RXD",
+     "net": "PI_RXD"
+    }
+   }
+  },
+  {
+   "ref": "R15",
+   "value": "47",
+   "description": "저항 47 1/4 W ±1 %",
+   "mpn": "1/4W 1% 축형",
+   "devicemart": "1988",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "RC 필터 (페라이트 비드 대체)",
+   "group": "④ 3.3 V 전원 (ADC 전용)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "+5V"
+    },
+    "2": {
+     "name": "2",
+     "net": "+5V_LDO"
+    }
+   }
+  },
+  {
+   "ref": "C3",
+   "value": "10uF",
+   "description": "MLCC 10 µF 25 V X7R 1206",
+   "mpn": "CL31B106KAHNFNE",
+   "devicemart": "15972909",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "LDO 입력",
+   "group": "④ 3.3 V 전원 (ADC 전용)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "+5V_LDO"
+    },
+    "2": {
+     "name": "2",
+     "net": "GND"
+    }
+   }
+  },
+  {
+   "ref": "U1",
+   "value": "MCP1700-3302E/TO",
+   "description": "LDO 3.3 V 250 mA",
+   "mpn": "MCP1700-3302E/TO (Microchip)",
+   "devicemart": "6908155",
+   "footprint": "Package_TO_SOT_THT:TO-92_Inline",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "TO-92 핀: 1 GND, 2 VIN, 3 VOUT (데이터시트로 확인)",
+   "group": "④ 3.3 V 전원 (ADC 전용)",
+   "pins": {
+    "1": {
+     "name": "GND",
+     "net": "GND"
+    },
+    "2": {
+     "name": "VIN",
+     "net": "+5V_LDO"
+    },
+    "3": {
+     "name": "VOUT",
+     "net": "+3V3"
+    }
+   }
+  },
+  {
+   "ref": "C4",
+   "value": "1uF",
+   "description": "MLCC 1 µF 16 V X7R 0805",
+   "mpn": "AC0805KKX7R7BB105 (Yageo)",
+   "devicemart": "16110239",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "LDO 출력 (안정성 필수)",
+   "group": "④ 3.3 V 전원 (ADC 전용)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "2",
+     "net": "GND"
+    }
+   }
+  },
+  {
+   "ref": "R16",
+   "value": "47",
+   "description": "저항 47 1/4 W ±1 %",
+   "mpn": "1/4W 1% 축형",
+   "devicemart": "1988",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "RC 필터 (페라이트 비드 대체). AVDD 약 0.7 mA → 강하 약 33 mV",
+   "group": "④ 3.3 V 전원 (ADC 전용)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "2",
+     "net": "+3V3A"
+    }
+   }
+  },
+  {
+   "ref": "C5",
+   "value": "10uF",
+   "description": "MLCC 10 µF 25 V X7R 1206",
+   "mpn": "CL31B106KAHNFNE",
+   "devicemart": "15972909",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "",
+   "group": "④ 3.3 V 전원 (ADC 전용)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "+3V3A"
+    },
+    "2": {
+     "name": "2",
+     "net": "AGND"
+    }
+   }
+  },
+  {
+   "ref": "C6",
+   "value": "100nF",
+   "description": "MLCC 0.1 µF 50 V X7R 1206",
+   "mpn": "12065C104JAT2A (AVX)",
+   "devicemart": "16117855",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "U3 12–5번 핀 바로 옆",
+   "group": "④ 3.3 V 전원 (ADC 전용)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "+3V3A"
+    },
+    "2": {
+     "name": "2",
+     "net": "AGND"
+    }
+   }
+  },
+  {
+   "ref": "C7",
+   "value": "100nF",
+   "description": "MLCC 0.1 µF 50 V X7R 1206",
+   "mpn": "12065C104JAT2A (AVX)",
+   "devicemart": "16117855",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "U3 13–4번 핀 바로 옆",
+   "group": "④ 3.3 V 전원 (ADC 전용)",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "2",
+     "net": "GND"
+    }
+   }
+  },
+  {
+   "ref": "R3",
+   "value": "49.9",
+   "description": "부담저항 49.9 Ω 1 % 50 ppm",
+   "mpn": "RN60C49R9FB14 (Vishay Dale)",
+   "devicemart": "16213910",
+   "footprint": "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "합 99.8 Ω (ZMPT101B 정확도 기준 100 Ω)",
+   "group": "⑤ 아날로그 입력부",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "ZMPT_S2"
+    },
+    "2": {
+     "name": "2",
+     "net": "BIAS"
+    }
+   }
+  },
+  {
+   "ref": "R4",
+   "value": "49.9",
+   "description": "부담저항 49.9 Ω 1 % 50 ppm",
+   "mpn": "RN60C49R9FB14 (Vishay Dale)",
+   "devicemart": "16213910",
+   "footprint": "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "",
+   "group": "⑤ 아날로그 입력부",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "ZMPT_S1"
+    },
+    "2": {
+     "name": "2",
+     "net": "BIAS"
+    }
+   }
+  },
+  {
+   "ref": "R5",
+   "value": "1k",
+   "description": "저항 1k 1/4 W ±1 %",
+   "mpn": "1/4W 1% 축형",
+   "devicemart": "2014",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "입력 필터",
+   "group": "⑤ 아날로그 입력부",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "ZMPT_S2"
+    },
+    "2": {
+     "name": "2",
+     "net": "ADC_AIN0"
+    }
+   }
+  },
+  {
+   "ref": "R6",
+   "value": "1k",
+   "description": "저항 1k 1/4 W ±1 %",
+   "mpn": "1/4W 1% 축형",
+   "devicemart": "2014",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "입력 필터",
+   "group": "⑤ 아날로그 입력부",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "ZMPT_S1"
+    },
+    "2": {
+     "name": "2",
+     "net": "ADC_AIN1"
+    }
+   }
+  },
+  {
+   "ref": "C20",
+   "value": "10nF C0G",
+   "description": "MLCC 10 nF 50 V C0G 방사형",
+   "mpn": "FG18C0G1H103JNT00 (TDK)",
+   "devicemart": "16213925",
+   "footprint": "Capacitor_THT:C_Disc_D3.8mm_W2.6mm_P2.50mm",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "U3 11–10번 핀 바로 옆. 반드시 C0G",
+   "group": "⑤ 아날로그 입력부",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "ADC_AIN0"
+    },
+    "2": {
+     "name": "2",
+     "net": "ADC_AIN1"
+    }
+   }
+  },
+  {
+   "ref": "R7",
+   "value": "10k",
+   "description": "저항 10k 1/4 W ±1 %",
+   "mpn": "1/4W 1% 축형",
+   "devicemart": "2034",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "바이어스 분압 → 1.65 V",
+   "group": "⑤ 아날로그 입력부",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "+3V3A"
+    },
+    "2": {
+     "name": "2",
+     "net": "BIAS"
+    }
+   }
+  },
+  {
+   "ref": "R8",
+   "value": "10k",
+   "description": "저항 10k 1/4 W ±1 %",
+   "mpn": "1/4W 1% 축형",
+   "devicemart": "2034",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "바이어스 분압",
+   "group": "⑤ 아날로그 입력부",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "BIAS"
+    },
+    "2": {
+     "name": "2",
+     "net": "AGND"
+    }
+   }
+  },
+  {
+   "ref": "C21",
+   "value": "10uF",
+   "description": "MLCC 10 µF 25 V X7R 1206",
+   "mpn": "CL31B106KAHNFNE",
+   "devicemart": "15972909",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "",
+   "group": "⑤ 아날로그 입력부",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "BIAS"
+    },
+    "2": {
+     "name": "2",
+     "net": "AGND"
+    }
+   }
+  },
+  {
+   "ref": "U3",
+   "value": "ADS1220IPWR",
+   "description": "24비트 ADC, 내부 발진기·기준전압",
+   "mpn": "ADS1220IPWR (TI)",
+   "devicemart": "16137991",
+   "footprint": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "CLK(3)=DGND → 내부 발진기. 6~9번 미연결(반드시 띄움). PCB에 직접 실장 → 변환기판 불필요",
+   "group": "⑦ ADC · 디지털",
+   "pins": {
+    "1": {
+     "name": "SCLK",
+     "net": "ADC_SCLK"
+    },
+    "2": {
+     "name": "CS",
+     "net": "ADC_CS"
+    },
+    "3": {
+     "name": "CLK",
+     "net": "GND"
+    },
+    "4": {
+     "name": "DGND",
+     "net": "GND"
+    },
+    "5": {
+     "name": "AVSS",
+     "net": "AGND"
+    },
+    "6": {
+     "name": "AIN3/REFN1",
+     "net": null
+    },
+    "7": {
+     "name": "AIN2",
+     "net": null
+    },
+    "8": {
+     "name": "REFN0",
+     "net": null
+    },
+    "9": {
+     "name": "REFP0",
+     "net": null
+    },
+    "10": {
+     "name": "AIN1",
+     "net": "ADC_AIN1"
+    },
+    "11": {
+     "name": "AIN0",
+     "net": "ADC_AIN0"
+    },
+    "12": {
+     "name": "AVDD",
+     "net": "+3V3A"
+    },
+    "13": {
+     "name": "DVDD",
+     "net": "+3V3"
+    },
+    "14": {
+     "name": "DRDY",
+     "net": "ADC_DRDY"
+    },
+    "15": {
+     "name": "DOUT/DRDY",
+     "net": "ADC_DOUT"
+    },
+    "16": {
+     "name": "DIN",
+     "net": "ADC_DIN"
+    }
+   }
+  },
+  {
+   "ref": "R9",
+   "value": "47",
+   "description": "저항 47 1/4 W ±1 %",
+   "mpn": "1/4W 1% 축형",
+   "devicemart": "1988",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "SPI 직렬",
+   "group": "⑦ ADC · 디지털",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "SPI_SCLK"
+    },
+    "2": {
+     "name": "2",
+     "net": "ADC_SCLK"
+    }
+   }
+  },
+  {
+   "ref": "R10",
+   "value": "47",
+   "description": "저항 47 1/4 W ±1 %",
+   "mpn": "1/4W 1% 축형",
+   "devicemart": "1988",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "SPI 직렬",
+   "group": "⑦ ADC · 디지털",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "SPI_CE0"
+    },
+    "2": {
+     "name": "2",
+     "net": "ADC_CS"
+    }
+   }
+  },
+  {
+   "ref": "R11",
+   "value": "47",
+   "description": "저항 47 1/4 W ±1 %",
+   "mpn": "1/4W 1% 축형",
+   "devicemart": "1988",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "SPI 직렬",
+   "group": "⑦ ADC · 디지털",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "SPI_MOSI"
+    },
+    "2": {
+     "name": "2",
+     "net": "ADC_DIN"
+    }
+   }
+  },
+  {
+   "ref": "R12",
+   "value": "47",
+   "description": "저항 47 1/4 W ±1 %",
+   "mpn": "1/4W 1% 축형",
+   "devicemart": "1988",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "SPI 직렬",
+   "group": "⑦ ADC · 디지털",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "ADC_DOUT"
+    },
+    "2": {
+     "name": "2",
+     "net": "SPI_MISO"
+    }
+   }
+  },
+  {
+   "ref": "R13",
+   "value": "47",
+   "description": "저항 47 1/4 W ±1 %",
+   "mpn": "1/4W 1% 축형",
+   "devicemart": "1988",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "DRDY 직렬",
+   "group": "⑦ ADC · 디지털",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "ADC_DRDY"
+    },
+    "2": {
+     "name": "2",
+     "net": "PI_GPIO25"
+    }
+   }
+  },
+  {
+   "ref": "R14",
+   "value": "10k",
+   "description": "저항 10k 1/4 W ±1 %",
+   "mpn": "1/4W 1% 축형",
+   "devicemart": "2034",
+   "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "CS 풀업 (Pi 부팅 중 비선택)",
+   "group": "⑦ ADC · 디지털",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "ADC_CS"
+    },
+    "2": {
+     "name": "2",
+     "net": "+3V3"
+    }
+   }
+  },
+  {
+   "ref": "NT1",
+   "value": "NetTie",
+   "description": "AGND–GND 1점 연결",
+   "mpn": "-",
+   "devicemart": "-",
+   "footprint": "NetTie:NetTie-2_SMD_Pad0.5mm",
+   "custom_footprint": false,
+   "dnp": false,
+   "note": "U3 4·5번 핀 아래에 배치",
+   "group": "⑦ ADC · 디지털",
+   "pins": {
+    "1": {
+     "name": "1",
+     "net": "AGND"
+    },
+    "2": {
+     "name": "2",
+     "net": "GND"
+    }
+   }
+  }
+ ],
+ "nets": {
+  "+3V3": [
+   {
+    "ref": "U1",
+    "pin": 3,
+    "name": "VOUT"
+   },
+   {
+    "ref": "C4",
+    "pin": 1,
+    "name": "1"
+   },
+   {
+    "ref": "R16",
+    "pin": 1,
+    "name": "1"
+   },
+   {
+    "ref": "C7",
+    "pin": 1,
+    "name": "1"
+   },
+   {
+    "ref": "U3",
+    "pin": 13,
+    "name": "DVDD"
+   },
+   {
+    "ref": "R14",
+    "pin": 2,
+    "name": "2"
+   }
+  ],
+  "+3V3A": [
+   {
+    "ref": "R16",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "C5",
+    "pin": 1,
+    "name": "1"
+   },
+   {
+    "ref": "C6",
+    "pin": 1,
+    "name": "1"
+   },
+   {
+    "ref": "R7",
+    "pin": 1,
+    "name": "1"
+   },
+   {
+    "ref": "U3",
+    "pin": 12,
+    "name": "AVDD"
+   }
+  ],
+  "+5V": [
+   {
+    "ref": "F2",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "D1",
+    "pin": 1,
+    "name": "K"
+   },
+   {
+    "ref": "J2",
+    "pin": 2,
+    "name": "5V"
+   },
+   {
+    "ref": "J2",
+    "pin": 4,
+    "name": "5V"
+   },
+   {
+    "ref": "J5",
+    "pin": 1,
+    "name": "5V"
+   },
+   {
+    "ref": "R15",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "+5V_LDO": [
+   {
+    "ref": "R15",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "C3",
+    "pin": 1,
+    "name": "1"
+   },
+   {
+    "ref": "U1",
+    "pin": 2,
+    "name": "VIN"
+   }
+  ],
+  "+5V_RAW": [
+   {
+    "ref": "PS1",
+    "pin": 4,
+    "name": "+Vo"
+   },
+   {
+    "ref": "C1",
+    "pin": 1,
+    "name": "+"
+   },
+   {
+    "ref": "C2",
+    "pin": 1,
+    "name": "1"
+   },
+   {
+    "ref": "F2",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "AC_L": [
+   {
+    "ref": "J1",
+    "pin": 1,
+    "name": "L"
+   },
+   {
+    "ref": "F1",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "AC_N": [
+   {
+    "ref": "J1",
+    "pin": 2,
+    "name": "N"
+   },
+   {
+    "ref": "RV1",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "CX1",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "L1",
+    "pin": 3,
+    "name": "B1"
+   },
+   {
+    "ref": "R1A",
+    "pin": 1,
+    "name": "1"
+   },
+   {
+    "ref": "R1C",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "ADC_AIN0": [
+   {
+    "ref": "R5",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "C20",
+    "pin": 1,
+    "name": "1"
+   },
+   {
+    "ref": "U3",
+    "pin": 11,
+    "name": "AIN0"
+   }
+  ],
+  "ADC_AIN1": [
+   {
+    "ref": "R6",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "C20",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "U3",
+    "pin": 10,
+    "name": "AIN1"
+   }
+  ],
+  "ADC_CS": [
+   {
+    "ref": "U3",
+    "pin": 2,
+    "name": "CS"
+   },
+   {
+    "ref": "R10",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "R14",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "ADC_DIN": [
+   {
+    "ref": "U3",
+    "pin": 16,
+    "name": "DIN"
+   },
+   {
+    "ref": "R11",
+    "pin": 2,
+    "name": "2"
+   }
+  ],
+  "ADC_DOUT": [
+   {
+    "ref": "U3",
+    "pin": 15,
+    "name": "DOUT/DRDY"
+   },
+   {
+    "ref": "R12",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "ADC_DRDY": [
+   {
+    "ref": "U3",
+    "pin": 14,
+    "name": "DRDY"
+   },
+   {
+    "ref": "R13",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "ADC_SCLK": [
+   {
+    "ref": "U3",
+    "pin": 1,
+    "name": "SCLK"
+   },
+   {
+    "ref": "R9",
+    "pin": 2,
+    "name": "2"
+   }
+  ],
+  "AGND": [
+   {
+    "ref": "C5",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "C6",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "R8",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "C21",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "U3",
+    "pin": 5,
+    "name": "AVSS"
+   },
+   {
+    "ref": "NT1",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "BIAS": [
+   {
+    "ref": "R3",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "R4",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "R7",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "R8",
+    "pin": 1,
+    "name": "1"
+   },
+   {
+    "ref": "C21",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "GND": [
+   {
+    "ref": "PS1",
+    "pin": 3,
+    "name": "-Vo"
+   },
+   {
+    "ref": "C1",
+    "pin": 2,
+    "name": "-"
+   },
+   {
+    "ref": "C2",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "D1",
+    "pin": 2,
+    "name": "A"
+   },
+   {
+    "ref": "J2",
+    "pin": 6,
+    "name": "GND"
+   },
+   {
+    "ref": "J2",
+    "pin": 9,
+    "name": "GND"
+   },
+   {
+    "ref": "J2",
+    "pin": 14,
+    "name": "GND"
+   },
+   {
+    "ref": "J2",
+    "pin": 20,
+    "name": "GND"
+   },
+   {
+    "ref": "J2",
+    "pin": 25,
+    "name": "GND"
+   },
+   {
+    "ref": "J2",
+    "pin": 30,
+    "name": "GND"
+   },
+   {
+    "ref": "J2",
+    "pin": 34,
+    "name": "GND"
+   },
+   {
+    "ref": "J2",
+    "pin": 39,
+    "name": "GND"
+   },
+   {
+    "ref": "J5",
+    "pin": 2,
+    "name": "GND"
+   },
+   {
+    "ref": "C3",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "U1",
+    "pin": 1,
+    "name": "GND"
+   },
+   {
+    "ref": "C4",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "C7",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "U3",
+    "pin": 3,
+    "name": "CLK"
+   },
+   {
+    "ref": "U3",
+    "pin": 4,
+    "name": "DGND"
+   },
+   {
+    "ref": "NT1",
+    "pin": 2,
+    "name": "2"
+   }
+  ],
+  "L_F": [
+   {
+    "ref": "F1",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "RV1",
+    "pin": 1,
+    "name": "1"
+   },
+   {
+    "ref": "CX1",
+    "pin": 1,
+    "name": "1"
+   },
+   {
+    "ref": "L1",
+    "pin": 1,
+    "name": "A1"
+   },
+   {
+    "ref": "R2A",
+    "pin": 1,
+    "name": "1"
+   },
+   {
+    "ref": "R2C",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "L_HLK": [
+   {
+    "ref": "L1",
+    "pin": 2,
+    "name": "A2"
+   },
+   {
+    "ref": "PS1",
+    "pin": 1,
+    "name": "AC"
+   }
+  ],
+  "N_HLK": [
+   {
+    "ref": "L1",
+    "pin": 4,
+    "name": "B2"
+   },
+   {
+    "ref": "PS1",
+    "pin": 2,
+    "name": "AC"
+   }
+  ],
+  "PI_GPIO25": [
+   {
+    "ref": "J2",
+    "pin": 22,
+    "name": "GPIO25"
+   },
+   {
+    "ref": "R13",
+    "pin": 2,
+    "name": "2"
+   }
+  ],
+  "PI_RXD": [
+   {
+    "ref": "J2",
+    "pin": 10,
+    "name": "GPIO15_RXD"
+   },
+   {
+    "ref": "J5",
+    "pin": 4,
+    "name": "RXD"
+   }
+  ],
+  "PI_TXD": [
+   {
+    "ref": "J2",
+    "pin": 8,
+    "name": "GPIO14_TXD"
+   },
+   {
+    "ref": "J5",
+    "pin": 3,
+    "name": "TXD"
+   }
+  ],
+  "RL_M1": [
+   {
+    "ref": "R2A",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "R2B",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "RL_M2": [
+   {
+    "ref": "R2C",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "R2D",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "RN_M1": [
+   {
+    "ref": "R1A",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "R1B",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "RN_M2": [
+   {
+    "ref": "R1C",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "R1D",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "SPI_CE0": [
+   {
+    "ref": "J2",
+    "pin": 24,
+    "name": "GPIO8_CE0"
+   },
+   {
+    "ref": "R10",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "SPI_MISO": [
+   {
+    "ref": "J2",
+    "pin": 21,
+    "name": "GPIO9_MISO"
+   },
+   {
+    "ref": "R12",
+    "pin": 2,
+    "name": "2"
+   }
+  ],
+  "SPI_MOSI": [
+   {
+    "ref": "J2",
+    "pin": 19,
+    "name": "GPIO10_MOSI"
+   },
+   {
+    "ref": "R11",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "SPI_SCLK": [
+   {
+    "ref": "J2",
+    "pin": 23,
+    "name": "GPIO11_SCLK"
+   },
+   {
+    "ref": "R9",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "ZMPT_P1": [
+   {
+    "ref": "T1",
+    "pin": 1,
+    "name": "P1*"
+   },
+   {
+    "ref": "R1B",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "R1D",
+    "pin": 2,
+    "name": "2"
+   }
+  ],
+  "ZMPT_P2": [
+   {
+    "ref": "T1",
+    "pin": 2,
+    "name": "P2"
+   },
+   {
+    "ref": "R2B",
+    "pin": 2,
+    "name": "2"
+   },
+   {
+    "ref": "R2D",
+    "pin": 2,
+    "name": "2"
+   }
+  ],
+  "ZMPT_S1": [
+   {
+    "ref": "T1",
+    "pin": 3,
+    "name": "S1*"
+   },
+   {
+    "ref": "R4",
+    "pin": 1,
+    "name": "1"
+   },
+   {
+    "ref": "R6",
+    "pin": 1,
+    "name": "1"
+   }
+  ],
+  "ZMPT_S2": [
+   {
+    "ref": "T1",
+    "pin": 4,
+    "name": "S2"
+   },
+   {
+    "ref": "R3",
+    "pin": 1,
+    "name": "1"
+   },
+   {
+    "ref": "R5",
+    "pin": 1,
+    "name": "1"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+(version 1)
+
+# 220 V nets vs everything that is not 220 V (basic insulation, README: >= 6.4 mm)
+(rule "HV_to_LV"
+  (constraint clearance (min 6.4mm))
+  (condition "(A.NetClass == 'HV_PWR' || A.NetClass == 'HV_SIG') && B.NetClass != 'HV_PWR' && B.NetClass != 'HV_SIG' && B.NetName != ''"))
+(rule "HV_to_LV_creepage"
+  (constraint creepage (min 6.4mm))
+  (condition "(A.NetClass == 'HV_PWR' || A.NetClass == 'HV_SIG') && B.NetClass != 'HV_PWR' && B.NetClass != 'HV_SIG' && B.NetName != ''"))
+
+# J1 is a 5.08 mm terminal block: its own L/N pads are 2.48 mm apart by construction
+(rule "J1_pins"
+  (constraint clearance (min 2.4mm))
+  (condition "A.memberOfFootprint('J1') && B.memberOfFootprint('J1')"))
