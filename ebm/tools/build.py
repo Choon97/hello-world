@@ -144,7 +144,7 @@ for ref, x, y in [("R1B", 35.6, 63.66), ("R1A", 35.6, 76.02), ("R1D", 40.0, 63.6
 place("CX1", 54.7, 61.3, 180)              # L_F right, AC_N left
 place("RV1", 53.0, 69.2, 180)              # L_F right, AC_N left
 place("F1", 53.26, 84.0, 0)                 # AC_L -> L_F, next to J1
-place("L1", 46.9, 96.3, 180)               # inputs on the right, outputs on the left towards PS1
+place("L1", 46.9, 96.0, 180)               # inputs on the right, outputs on the left towards PS1
 place("J1", 53.0, 94.5, 0)                 # wire entry from the bottom edge
 
 # low-voltage power path: PS1 +Vo -> C2/C1 -> F2 -> D1 -> J2 5 V
@@ -250,9 +250,11 @@ def rule_area(pts, name, tracks=True, vias=True, pour=True):
 # the full 6.4 mm HV/LV distance is enforced by the clearance rule in ebm.kicad_dru
 rule_area([(0, STRIP[0]), (W, STRIP[0]), (W, STRIP[0] + 4.0), (0, STRIP[0] + 4.0)], "ISOLATION_STRIP")
 # keep autorouted tracks off the board edge (Freerouting does not know the 0.5 mm edge clearance)
-EK = 0.8
-for pts in ([(0, 0), (W, 0), (W, EK), (0, EK)], [(0, H - EK), (W, H - EK), (W, H), (0, H)],
-            [(0, 0), (EK, 0), (EK, H), (0, H)], [(W - EK, 0), (W, 0), (W, H), (W - EK, H)]):
+# 0.8 mm along the low-voltage part; 0.3 mm in the 220 V part, where the 2.5 mm HV clearance
+# already keeps tracks away from the keep-out (a wider one would block the pads near the edge)
+EK, EH, Y = 0.8, 0.3, STRIP[0]
+for pts in ([(0, 0), (W, 0), (W, EK), (0, EK)], [(0, 0), (EK, 0), (EK, Y), (0, Y)], [(W - EK, 0), (W, 0), (W, Y), (W - EK, Y)],
+            [(0, Y), (EH, Y), (EH, H), (0, H)], [(W - EH, Y), (W, Y), (W, H), (W - EH, H)], [(0, H - EH), (W, H - EH), (W, H), (0, H)]):
     rule_area(pts, "EDGE_KEEPOUT", pour=False)
 
 
