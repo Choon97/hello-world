@@ -179,7 +179,7 @@ if BOARD == "A":
     }
 else:
     BOARD_PLACE = {
-        "J3": (1, 50.78, 3.0, 270), "J4": (1, 58.0, 3.0, 90), "NT2": (None, 54.0, 3.0, 0),
+        "J3": (1, 21.5, 3.0, 90), "J4": (1, 58.0, 3.0, 90), "NT2": (None, 54.0, 3.0, 0),
         "C3": (None, 10.0, 20.5, 0),
         "R6": (1, 34.0, 14.2, 270), "R5": (1, 37.2, 14.2, 270), "R8": (1, 40.4, 14.2, 270),
         "R9": (1, 43.6, 14.2, 270), "R7": (1, 46.8, 14.2, 270),
@@ -249,6 +249,11 @@ def rule_area(pts, name, tracks=True, vias=True, pour=True):
 # routing keep-out: 4 mm band inside the 6.4 mm strip (220 V pads may sit 2.5 mm below it);
 # the full 6.4 mm HV/LV distance is enforced by the clearance rule in ebm.kicad_dru
 rule_area([(0, STRIP[0]), (W, STRIP[0]), (W, STRIP[0] + 4.0), (0, STRIP[0] + 4.0)], "ISOLATION_STRIP")
+# keep autorouted tracks off the board edge (Freerouting does not know the 0.5 mm edge clearance)
+EK = 0.8
+for pts in ([(0, 0), (W, 0), (W, EK), (0, EK)], [(0, H - EK), (W, H - EK), (W, H), (0, H)],
+            [(0, 0), (EK, 0), (EK, H), (0, H)], [(W - EK, 0), (W, 0), (W, H), (W - EK, H)]):
+    rule_area(pts, "EDGE_KEEPOUT", pour=False)
 
 
 def circle_pts(cx, cy, rr, n=24):
@@ -312,7 +317,7 @@ HV_SIG = ["RN_M1", "RN_M2", "RL_M1", "RL_M2", "ZMPT_P1", "ZMPT_P2"]
 nc("HV_PWR", 1.0, 2.5, 1.6, 0.8)
 nc("HV_SIG", 0.5, 2.5, 1.2, 0.6)
 nc("PWR", 1.5, 0.2, 1.0, 0.5)
-nc("P3V3", 0.5, 0.2)
+nc("P3V3", 0.4, 0.2)  # 0.4 mm still fits between 2.54 mm header pads
 ns.ClearNetclassPatternAssignments()
 for n in HV_PWR:
     ns.SetNetclassPatternAssignment(n, "HV_PWR")
