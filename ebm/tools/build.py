@@ -144,7 +144,7 @@ for ref, x, y in [("R1B", 35.6, 63.66), ("R1A", 35.6, 76.02), ("R1D", 40.0, 63.6
 place("CX1", 54.7, 61.3, 180)              # L_F right, AC_N left
 place("RV1", 53.0, 69.2, 180)              # L_F right, AC_N left
 place("F1", 53.26, 84.0, 0)                 # AC_L -> L_F, next to J1
-place("L1", 46.9, 96.0, 180)               # inputs on the right, outputs on the left towards PS1
+place("L1", 46.9, 96.3 if BOARD == "A" else 96.0, 180)  # B: 0.3 mm up for its autoroute               # inputs on the right, outputs on the left towards PS1
 place("J1", 53.0, 94.5, 0)                 # wire entry from the bottom edge
 
 # low-voltage power path: PS1 +Vo -> C2/C1 -> F2 -> D1 -> J2 5 V

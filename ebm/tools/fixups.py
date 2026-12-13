@@ -59,20 +59,42 @@ def connected(a, c):
 
 
 FIXES = [
+    (("NT1", "2"), ("U3", "4"), "GND", 0.25, lambda a, c: [(a[0], c[1])]),
     # (pad A, pad B, net, width, waypoints between)
     # DVDD: out between pins 12/14 and C6, up into C7 pad 1
     (("U3", "13"), ("C7", "1"), "+3V3", 0.2, lambda a, c: [(54.45, a[1]), (54.45, 21.5), (55.0, 21.5)]),
     (("PS1", "4"), ("C1", "1"), "+5V_RAW", 1.5, lambda a, c: []),
-    (("NT1", "2"), ("U3", "4"), "GND", 0.25, lambda a, c: [(a[0], c[1])]),
+    # +5V: D1 cathode up to J2 pin 2, passing left of J2 pin 1 and right of the Pi M2.5 hole
+    (("D1", "1"), ("J2", "2"), "+5V", 1.5, lambda a, c: [(8.6, 12.4), (8.6, c[1])]),
+    # +5V: R15 to D1 on top, below D1's body and above C4/U1
+    (("R15", "1"), ("D1", "1"), "+5V", 1.5, lambda a, c: [(19.5, 17.9), (5.5, 17.9)]),
 ]
-for (ra, na), (rc, nc_), net, w, via in FIXES:
+for fx in FIXES:
+    (ra, na), (rc, nc_), net, w, via = fx[:5]
+    layer = fx[5] if len(fx) > 5 else pcbnew.F_Cu
     pa, pc = pad(ra, na), pad(rc, nc_)
     if connected(pa, pc):
         print("already connected:", ra, rc)
         continue
     a, c = xy(pa), xy(pc)
-    track([a] + via(a, c) + [c], net, w)
+    track([a] + via(a, c) + [c], net, w, layer)
     print("added", net, ra, "->", rc)
+
+# NT1 GND side: short stub + via down to the bottom GND pour (AGND pour is top-only)
+nt = pad("NT1", "2")
+b.BuildConnectivity()
+conn = b.GetConnectivity()
+if not any(i.GetNetname() == "GND" and i.Type() != pcbnew.PCB_TRACE_T for i in conn.GetConnectedItems(nt)):
+    x, y = xy(nt)
+    # via right at the pad: the autorouted AGND/+3V3 tracks box NT1 in on the top layer
+    track([(x, y), (x, y + 0.15)], "GND", 0.25)
+    v = pcbnew.PCB_VIA(b)
+    v.SetPosition(pcbnew.VECTOR2I(mm(O + x), mm(O + y + 0.15)))
+    v.SetWidth(mm(0.6))
+    v.SetDrill(mm(0.3))
+    v.SetNet(b.FindNet("GND"))
+    b.Add(v)
+    print("added NT1 GND via")
 
 pcbnew.ZONE_FILLER(b).Fill(b.Zones())
 pcbnew.SaveBoard(path, b)
